@@ -1,0 +1,285 @@
+{
+  "generated_at_utc": "2026-12-12T17:32:26.853771+00:00",
+  "dataset_path": "data\\processed\\base_mensal_consolidada.parquet",
+  "shape": {
+    "rows": 143,
+    "columns": 174
+  },
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "check": "continuidade_mensal_2015_2026_11",
+      "passed": true,
+      "details": "Esperados 143 meses contínuos; encontrados 143 (2015-01-01..2026-11-01)."
+    },
+    {
+      "check": "sem_dados_2027_fabricados",
+      "passed": true,
+      "details": "Linhas com ano >= 2027: 0."
+    },
+    {
+      "check": "sem_duplicidades_data",
+      "passed": true,
+      "details": "Datas duplicadas: 0."
+    },
+    {
+      "check": "ordem_fisica_temperaturas",
+      "passed": true,
+      "details": "Verifica temp_min <= temp_media <= temp_max em todos os 143 meses."
+    },
+    {
+      "check": "limites_fisicos_umidade",
+      "passed": true,
+      "details": "Intervalo observado de umidade: [62.65%, 82.20%]."
+    },
+    {
+      "check": "precipitacao_nao_negativa",
+      "passed": true,
+      "details": "Mínimo=0.06 mm, Máximo=596.00 mm."
+    },
+    {
+      "check": "consistencia_dias_calor",
+      "passed": true,
+      "details": "dias_calor em [0, 30], sempre >= dias_calor_extremo."
+    },
+    {
+      "check": "consistencia_regra_noaa_enso",
+      "passed": true,
+      "details": "El Niño sempre ONI >= +0.5 (True); La Niña sempre ONI <= -0.5 (True)."
+    },
+    {
+      "check": "google_trends_escala_0_100",
+      "passed": true,
+      "details": "interesse_ar em [15, 100]."
+    },
+    {
+      "check": "preservacao_lacuna_ipca_ar_fortaleza_2015_2019",
+      "passed": true,
+      "details": "2015–2019 totalmente NaN=True; 2020–2026/11 totalmente preenchido=True."
+    },
+    {
+      "check": "preservacao_ausencia_preco_ar_nominal",
+      "passed": true,
+      "details": "Coluna preco_ar mantida integralmente NaN (sem preços nominais históricos inventados)."
+    }
+  ],
+  "missing_summary": {
+    "oni": {
+      "n_valid": 142,
+      "n_missing": 1,
+      "pct_missing": 0.7
+    },
+    "fase_enso": {
+      "n_valid": 142,
+      "n_missing": 1,
+      "pct_missing": 0.7
+    },
+    "a305_temp_media": {
+      "n_valid": 99,
+      "n_missing": 44,
+      "pct_missing": 30.77
+    },
+    "temp_media": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "temp_max": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "temp_min": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "umidade_media": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "precipitacao": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "anomalia_temperatura": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "dias_calor": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "interesse_ar": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "volume_varejo": {
+      "n_valid": 142,
+      "n_missing": 1,
+      "pct_missing": 0.7
+    },
+    "receita_varejo": {
+      "n_valid": 142,
+      "n_missing": 1,
+      "pct_missing": 0.7
+    },
+    "ipca_geral_rmf_mom": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "ipca_eletro_rmf_mom": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "ipca_ar_rmf_mom": {
+      "n_valid": 83,
+      "n_missing": 60,
+      "pct_missing": 41.96
+    },
+    "ipca_ar_br_mom": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "renda_real_ce": {
+      "n_valid": 141,
+      "n_missing": 2,
+      "pct_missing": 1.4
+    },
+    "renda_real_fortaleza": {
+      "n_valid": 117,
+      "n_missing": 26,
+      "pct_missing": 18.18
+    },
+    "cambio_usd_brl": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "selic_mensal_pct": {
+      "n_valid": 143,
+      "n_missing": 0,
+      "pct_missing": 0.0
+    },
+    "zfm_split_producao": {
+      "n_valid": 54,
+      "n_missing": 89,
+      "pct_missing": 62.24
+    },
+    "preco_ar": {
+      "n_valid": 0,
+      "n_missing": 143,
+      "pct_missing": 100.0
+    }
+  },
+  "outliers_iqr": {
+    "temp_media": {
+      "n_valid": 143,
+      "n_outliers": 1,
+      "q1": 26.851,
+      "q3": 27.772,
+      "lower": 25.47,
+      "upper": 29.153,
+      "outlier_months": [
+        "2026-11"
+      ]
+    },
+    "temp_max": {
+      "n_valid": 143,
+      "n_outliers": 0,
+      "q1": 31.124,
+      "q3": 32.321,
+      "lower": 29.328,
+      "upper": 34.117,
+      "outlier_months": []
+    },
+    "anomalia_temperatura": {
+      "n_valid": 143,
+      "n_outliers": 3,
+      "q1": -0.232,
+      "q3": 0.274,
+      "lower": -0.991,
+      "upper": 1.033,
+      "outlier_months": [
+        "2016-03",
+        "2022-06",
+        "2024-01"
+      ]
+    },
+    "precipitacao": {
+      "n_valid": 143,
+      "n_outliers": 1,
+      "q1": 13.2,
+      "q3": 216.633,
+      "lower": -291.95,
+      "upper": 521.783,
+      "outlier_months": [
+        "2022-03"
+      ]
+    },
+    "interesse_ar": {
+      "n_valid": 143,
+      "n_outliers": 3,
+      "q1": 26.0,
+      "q3": 41.0,
+      "lower": 3.5,
+      "upper": 63.5,
+      "outlier_months": [
+        "2023-11",
+        "2024-01",
+        "2026-11"
+      ]
+    },
+    "volume_varejo": {
+      "n_valid": 142,
+      "n_outliers": 3,
+      "q1": 91.821,
+      "q3": 121.105,
+      "lower": 47.896,
+      "upper": 165.03,
+      "outlier_months": [
+        "2020-04",
+        "2020-05",
+        "2026-05"
+      ]
+    },
+    "ipca_geral_rmf_mom": {
+      "n_valid": 143,
+      "n_outliers": 0,
+      "q1": 0.17,
+      "q3": 0.785,
+      "lower": -0.752,
+      "upper": 1.708,
+      "outlier_months": []
+    },
+    "ipca_ar_rmf_mom": {
+      "n_valid": 83,
+      "n_outliers": 2,
+      "q1": -1.34,
+      "q3": 1.96,
+      "lower": -6.29,
+      "upper": 6.91,
+      "outlier_months": [
+        "2020-10",
+        "2021-06"
+      ]
+    },
+    "cambio_usd_brl": {
+      "n_valid": 143,
+      "n_outliers": 0,
+      "q1": 3.733,
+      "q3": 5.308,
+      "lower": 1.369,
+      "upper": 7.672,
+      "outlier_months": []
+    }
+  }
+}

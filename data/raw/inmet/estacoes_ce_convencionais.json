@@ -1,0 +1,36 @@
+[
+  {
+    "CD_OSCAR": "0-2000-0-82588",
+    "DC_NOME": "MORADA NOVA",
+    "FL_CAPITAL": "N",
+    "DT_FIM_OPERACAO": null,
+    "CD_SITUACAO": "Operante",
+    "TP_ESTACAO": "Convencional",
+    "VL_LATITUDE": "-5.13666666",
+    "CD_WSI": "0-76-0-2308708000W82588",
+    "CD_DISTRITO": " 03",
+    "VL_ALTITUDE": "43.62",
+    "SG_ESTADO": "CE",
+    "SG_ENTIDADE": "INMET",
+    "CD_ESTACAO": "82588",
+    "VL_LONGITUDE": "-38.35666666",
+    "DT_INICIO_OPERACAO": "1962-09-30T21:00:00.000-03:00"
+  },
+  {
+    "CD_OSCAR": "0-2000-0-82586",
+    "DC_NOME": "QUIXERAMOBIM",
+    "FL_CAPITAL": "N",
+    "DT_FIM_OPERACAO": null,
+    "CD_SITUACAO": "Operante",
+    "TP_ESTACAO": "Convencional",
+    "VL_LATITUDE": "-5.17305554",
+    "CD_WSI": "0-76-0-2311405000W82586",
+    "CD_DISTRITO": " 03",
+    "VL_ALTITUDE": "227.33",
+    "SG_ESTADO": "CE",
+    "SG_ENTIDADE": "INMET",
+    "CD_ESTACAO": "82586",
+    "VL_LONGITUDE": "-39.28722221",
+    "DT_INICIO_OPERACAO": "1895-12-31T21:00:00.000-03:00"
+  }
+]

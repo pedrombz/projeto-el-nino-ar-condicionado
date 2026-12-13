@@ -1,0 +1,20 @@
+{
+  "pib_trimestral_2t2026": {
+    "status": "downloaded",
+    "url": "https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2026/09/APRESENTACAO_PIB_2o_TRIM_2026_IPECE.pdf",
+    "size_bytes": 1856441,
+    "local_file": "data\\raw\\ipece\\APRESENTACAO_PIB_2o_TRIM_2026_IPECE.pdf"
+  },
+  "ipece_conjuntura_2t2026": {
+    "status": "downloaded",
+    "url": "https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2026/10/IPECE_CONJUNTURA_2_trim2026.pdf",
+    "size_bytes": 1565689,
+    "local_file": "data\\raw\\ipece\\IPECE_CONJUNTURA_2_trim2026.pdf"
+  },
+  "enfoque_comercio_varejista_n307": {
+    "status": "downloaded",
+    "url": "https://www.ipece.ce.gov.br/wp-content/uploads/sites/45/2025/12/Enfoque_Economico_N307_011225.pdf",
+    "size_bytes": 402004,
+    "local_file": "data\\raw\\ipece\\Enfoque_Economico_N307_011225.pdf"
+  }
+}

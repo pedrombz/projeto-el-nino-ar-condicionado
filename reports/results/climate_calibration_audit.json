@@ -1,0 +1,100 @@
+{
+  "total_months": 143,
+  "inmet_a305_complete_months": 99,
+  "reanalysis_calibrated_months": 44,
+  "hot_day_threshold_c": 32.0,
+  "extreme_hot_day_threshold_c": 32.9,
+  "climatology_reference_period": "2015-2024",
+  "calibration_parameters": {
+    "additive_bias_era5_by_month": {
+      "temp": {
+        "1": 0.8421,
+        "2": 0.9251,
+        "3": 0.7747,
+        "4": 0.7256,
+        "5": 0.7138,
+        "6": 0.8097,
+        "7": 0.6265,
+        "8": 0.3502,
+        "9": 0.4137,
+        "10": 0.4302,
+        "11": 0.5445,
+        "12": 0.7631
+      },
+      "tmax": {
+        "1": 1.459,
+        "2": 1.5952,
+        "3": 1.7257,
+        "4": 1.6603,
+        "5": 1.5713,
+        "6": 1.2674,
+        "7": 1.0516,
+        "8": 0.3968,
+        "9": 0.6374,
+        "10": 0.9079,
+        "11": 1.3109,
+        "12": 1.4645
+      },
+      "tmin": {
+        "1": 0.4386,
+        "2": 0.5379,
+        "3": 0.2789,
+        "4": 0.196,
+        "5": 0.2494,
+        "6": 0.2893,
+        "7": 0.0849,
+        "8": -0.0964,
+        "9": 0.0596,
+        "10": 0.0408,
+        "11": 0.149,
+        "12": 0.4505
+      },
+      "hum": {
+        "1": -6.5759,
+        "2": -7.3853,
+        "3": -6.7839,
+        "4": -6.3951,
+        "5": -6.0034,
+        "6": -5.7757,
+        "7": -4.4482,
+        "8": -3.0568,
+        "9": -3.7468,
+        "10": -4.5038,
+        "11": -5.0954,
+        "12": -6.2041
+      }
+    },
+    "nasa_precipitation_scale_factor": 1.4991
+  },
+  "validation_on_complete_a305_months": {
+    "n_months": 99,
+    "era5_cal_temp_media": {
+      "pearson_r": 0.9643,
+      "rmse_c": 0.169,
+      "mae_c": 0.1354
+    },
+    "era5_cal_temp_max": {
+      "pearson_r": 0.7902,
+      "rmse_c": 0.5472
+    },
+    "era5_cal_temp_min": {
+      "pearson_r": 0.8958,
+      "rmse_c": 0.3672
+    },
+    "era5_cal_umidade": {
+      "pearson_r": 0.9569,
+      "rmse_pct": 1.5201
+    },
+    "nasa_cal_precipitacao": {
+      "n_months": 97,
+      "pearson_r": 0.9678,
+      "rmse_mm": 35.82
+    },
+    "gsod_sbfz_surface_cross_check": {
+      "n_months": 99,
+      "pearson_r": 0.8978,
+      "bias_c": 0.2272,
+      "rmse_c": 0.355
+    }
+  }
+}

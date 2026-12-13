@@ -1,0 +1,848 @@
+{
+  "regressoes_demanda": {
+    "D1_principal": {
+      "modelo": "D1_Demanda_Busca_CE_Log",
+      "y": "log_interesse_ar",
+      "n": 141,
+      "r2": 0.8935,
+      "r2_adj": 0.8853,
+      "aic": -203.17,
+      "bic": -170.74,
+      "f_p_value": 0.0,
+      "diagnosticos": {
+        "durbin_watson": 1.139,
+        "breusch_godfrey_lag3_p": 0.0,
+        "breusch_pagan_p": 0.18751,
+        "jarque_bera_p": 0.02921,
+        "max_vif": 2.302
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": 6.89228,
+          "se_hac": 2.05851,
+          "t_stat": 3.348,
+          "p_value": 0.00081,
+          "sig_5pct": true,
+          "vif": null
+        },
+        {
+          "variavel": "anomalia_temperatura",
+          "coef": 0.1282,
+          "se_hac": 0.02989,
+          "t_stat": 4.289,
+          "p_value": 2e-05,
+          "sig_5pct": true,
+          "vif": 1.402
+        },
+        {
+          "variavel": "oni",
+          "coef": 0.07424,
+          "se_hac": 0.01594,
+          "t_stat": 4.658,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.485
+        },
+        {
+          "variavel": "anomalia_precipitacao",
+          "coef": -0.00012,
+          "se_hac": 0.00014,
+          "t_stat": -0.902,
+          "p_value": 0.36688,
+          "sig_5pct": false,
+          "vif": 1.406
+        },
+        {
+          "variavel": "mes_sin",
+          "coef": 0.03473,
+          "se_hac": 0.01506,
+          "t_stat": 2.306,
+          "p_value": 0.02113,
+          "sig_5pct": true,
+          "vif": 1.035
+        },
+        {
+          "variavel": "mes_cos",
+          "coef": 0.15852,
+          "se_hac": 0.01819,
+          "t_stat": 8.714,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.055
+        },
+        {
+          "variavel": "t",
+          "coef": 0.00779,
+          "se_hac": 0.0004,
+          "t_stat": 19.282,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 2.302
+        },
+        {
+          "variavel": "log_renda_ce",
+          "coef": -0.49905,
+          "se_hac": 0.26746,
+          "t_stat": -1.866,
+          "p_value": 0.06205,
+          "sig_5pct": false,
+          "vif": 2.217
+        },
+        {
+          "variavel": "ipca_eletro_rmf_mom",
+          "coef": -0.00789,
+          "se_hac": 0.00886,
+          "t_stat": -0.89,
+          "p_value": 0.37341,
+          "sig_5pct": false,
+          "vif": 1.072
+        },
+        {
+          "variavel": "selic_anualizada_pct",
+          "coef": -0.01303,
+          "se_hac": 0.00377,
+          "t_stat": -3.456,
+          "p_value": 0.00055,
+          "sig_5pct": true,
+          "vif": 1.494
+        },
+        {
+          "variavel": "dummy_covid",
+          "coef": -0.09079,
+          "se_hac": 0.08532,
+          "t_stat": -1.064,
+          "p_value": 0.28727,
+          "sig_5pct": false,
+          "vif": 1.264
+        }
+      ]
+    },
+    "D1_sensibilidade_a305_pura": {
+      "modelo": "D1_Sensibilidade_A305_Pura",
+      "y": "log_interesse_ar",
+      "n": 99,
+      "r2": 0.8747,
+      "r2_adj": 0.8604,
+      "aic": -133.12,
+      "bic": -104.57,
+      "f_p_value": 0.0,
+      "diagnosticos": {
+        "durbin_watson": 1.061,
+        "breusch_godfrey_lag3_p": 1e-05,
+        "breusch_pagan_p": 0.67995,
+        "jarque_bera_p": 0.03076,
+        "max_vif": 4.507
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": -0.55541,
+          "se_hac": 4.24797,
+          "t_stat": -0.131,
+          "p_value": 0.89597,
+          "sig_5pct": false,
+          "vif": null
+        },
+        {
+          "variavel": "a305_anomalia_temperatura",
+          "coef": 0.14926,
+          "se_hac": 0.04242,
+          "t_stat": 3.519,
+          "p_value": 0.00043,
+          "sig_5pct": true,
+          "vif": 1.452
+        },
+        {
+          "variavel": "oni",
+          "coef": 0.07854,
+          "se_hac": 0.01676,
+          "t_stat": 4.685,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.711
+        },
+        {
+          "variavel": "anomalia_precipitacao",
+          "coef": -0.00015,
+          "se_hac": 0.00018,
+          "t_stat": -0.841,
+          "p_value": 0.40058,
+          "sig_5pct": false,
+          "vif": 1.453
+        },
+        {
+          "variavel": "mes_sin",
+          "coef": 0.03602,
+          "se_hac": 0.01997,
+          "t_stat": 1.804,
+          "p_value": 0.07125,
+          "sig_5pct": false,
+          "vif": 1.12
+        },
+        {
+          "variavel": "mes_cos",
+          "coef": 0.16869,
+          "se_hac": 0.02222,
+          "t_stat": 7.592,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.07
+        },
+        {
+          "variavel": "t",
+          "coef": 0.00755,
+          "se_hac": 0.00045,
+          "t_stat": 16.889,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.325
+        },
+        {
+          "variavel": "log_renda_ce",
+          "coef": 0.46124,
+          "se_hac": 0.54841,
+          "t_stat": 0.841,
+          "p_value": 0.40032,
+          "sig_5pct": false,
+          "vif": 4.507
+        },
+        {
+          "variavel": "ipca_eletro_rmf_mom",
+          "coef": 0.00154,
+          "se_hac": 0.01071,
+          "t_stat": 0.144,
+          "p_value": 0.88536,
+          "sig_5pct": false,
+          "vif": 1.116
+        },
+        {
+          "variavel": "selic_anualizada_pct",
+          "coef": -0.00537,
+          "se_hac": 0.0043,
+          "t_stat": -1.25,
+          "p_value": 0.21145,
+          "sig_5pct": false,
+          "vif": 3.923
+        },
+        {
+          "variavel": "dummy_covid",
+          "coef": -0.14634,
+          "se_hac": 0.0812,
+          "t_stat": -1.802,
+          "p_value": 0.07152,
+          "sig_5pct": false,
+          "vif": 1.654
+        }
+      ]
+    },
+    "D1_estabilidade_2015_2020": {
+      "modelo": "D1_Estabilidade_2015_2020",
+      "y": "log_interesse_ar",
+      "n": 72,
+      "r2": 0.8107,
+      "r2_adj": 0.7796,
+      "aic": -95.48,
+      "bic": -70.44,
+      "f_p_value": 0.0,
+      "diagnosticos": {
+        "durbin_watson": 1.219,
+        "breusch_godfrey_lag3_p": 0.00779,
+        "breusch_pagan_p": 0.85876,
+        "jarque_bera_p": 0.07611,
+        "max_vif": 13.039
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": 1.55161,
+          "se_hac": 8.16811,
+          "t_stat": 0.19,
+          "p_value": 0.84934,
+          "sig_5pct": false,
+          "vif": null
+        },
+        {
+          "variavel": "anomalia_temperatura",
+          "coef": 0.19453,
+          "se_hac": 0.04819,
+          "t_stat": 4.037,
+          "p_value": 5e-05,
+          "sig_5pct": true,
+          "vif": 1.785
+        },
+        {
+          "variavel": "oni",
+          "coef": 0.05627,
+          "se_hac": 0.02134,
+          "t_stat": 2.637,
+          "p_value": 0.00836,
+          "sig_5pct": true,
+          "vif": 2.126
+        },
+        {
+          "variavel": "anomalia_precipitacao",
+          "coef": -0.00018,
+          "se_hac": 0.00025,
+          "t_stat": -0.71,
+          "p_value": 0.47789,
+          "sig_5pct": false,
+          "vif": 1.938
+        },
+        {
+          "variavel": "mes_sin",
+          "coef": 0.05118,
+          "se_hac": 0.0193,
+          "t_stat": 2.651,
+          "p_value": 0.00803,
+          "sig_5pct": true,
+          "vif": 1.239
+        },
+        {
+          "variavel": "mes_cos",
+          "coef": 0.15151,
+          "se_hac": 0.02842,
+          "t_stat": 5.33,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.171
+        },
+        {
+          "variavel": "t",
+          "coef": 0.00793,
+          "se_hac": 0.00191,
+          "t_stat": 4.15,
+          "p_value": 3e-05,
+          "sig_5pct": true,
+          "vif": 10.371
+        },
+        {
+          "variavel": "log_renda_ce",
+          "coef": 0.20002,
+          "se_hac": 1.06077,
+          "t_stat": 0.189,
+          "p_value": 0.85044,
+          "sig_5pct": false,
+          "vif": 7.917
+        },
+        {
+          "variavel": "ipca_eletro_rmf_mom",
+          "coef": 0.00231,
+          "se_hac": 0.01354,
+          "t_stat": 0.17,
+          "p_value": 0.86465,
+          "sig_5pct": false,
+          "vif": 1.127
+        },
+        {
+          "variavel": "selic_anualizada_pct",
+          "coef": -0.01469,
+          "se_hac": 0.00892,
+          "t_stat": -1.646,
+          "p_value": 0.09984,
+          "sig_5pct": false,
+          "vif": 13.039
+        },
+        {
+          "variavel": "dummy_covid",
+          "coef": -0.20564,
+          "se_hac": 0.07879,
+          "t_stat": -2.61,
+          "p_value": 0.00906,
+          "sig_5pct": true,
+          "vif": 1.791
+        }
+      ]
+    },
+    "D1_estabilidade_2021_2026": {
+      "modelo": "D1_Estabilidade_2021_2026",
+      "y": "log_interesse_ar",
+      "n": 69,
+      "r2": 0.8921,
+      "r2_adj": 0.8757,
+      "aic": -134.17,
+      "bic": -111.83,
+      "f_p_value": 0.0,
+      "diagnosticos": {
+        "durbin_watson": 1.522,
+        "breusch_godfrey_lag3_p": 0.05473,
+        "breusch_pagan_p": 0.3792,
+        "jarque_bera_p": 0.11627,
+        "max_vif": 9.188
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": 13.59692,
+          "se_hac": 2.08627,
+          "t_stat": 6.517,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": null
+        },
+        {
+          "variavel": "anomalia_temperatura",
+          "coef": 0.13755,
+          "se_hac": 0.03256,
+          "t_stat": 4.225,
+          "p_value": 2e-05,
+          "sig_5pct": true,
+          "vif": 2.15
+        },
+        {
+          "variavel": "oni",
+          "coef": 0.08109,
+          "se_hac": 0.02154,
+          "t_stat": 3.765,
+          "p_value": 0.00017,
+          "sig_5pct": true,
+          "vif": 1.751
+        },
+        {
+          "variavel": "anomalia_precipitacao",
+          "coef": -0.00012,
+          "se_hac": 0.00013,
+          "t_stat": -0.949,
+          "p_value": 0.34251,
+          "sig_5pct": false,
+          "vif": 1.395
+        },
+        {
+          "variavel": "mes_sin",
+          "coef": 0.04167,
+          "se_hac": 0.01346,
+          "t_stat": 3.095,
+          "p_value": 0.00197,
+          "sig_5pct": true,
+          "vif": 1.14
+        },
+        {
+          "variavel": "mes_cos",
+          "coef": 0.15606,
+          "se_hac": 0.02148,
+          "t_stat": 7.265,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.29
+        },
+        {
+          "variavel": "t",
+          "coef": 0.01107,
+          "se_hac": 0.00144,
+          "t_stat": 7.685,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 9.188
+        },
+        {
+          "variavel": "log_renda_ce",
+          "coef": -1.42176,
+          "se_hac": 0.28103,
+          "t_stat": -5.059,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 4.657
+        },
+        {
+          "variavel": "ipca_eletro_rmf_mom",
+          "coef": -0.00727,
+          "se_hac": 0.0074,
+          "t_stat": -0.982,
+          "p_value": 0.32601,
+          "sig_5pct": false,
+          "vif": 1.324
+        },
+        {
+          "variavel": "selic_anualizada_pct",
+          "coef": -0.00787,
+          "se_hac": 0.00482,
+          "t_stat": -1.632,
+          "p_value": 0.10274,
+          "sig_5pct": false,
+          "vif": 3.802
+        }
+      ]
+    },
+    "D2_pmc_eletro_ce_yoy": {
+      "modelo": "D2_Demanda_PMC_Eletro_CE_YoY",
+      "y": "pmc_volume_eletro_ce_yoy_pct",
+      "n": 129,
+      "r2": 0.2766,
+      "r2_adj": 0.2348,
+      "aic": 1257.79,
+      "bic": 1280.67,
+      "f_p_value": 0.0,
+      "diagnosticos": {
+        "durbin_watson": 1.291,
+        "breusch_godfrey_lag3_p": 0.00019,
+        "breusch_pagan_p": 0.03286,
+        "jarque_bera_p": 0.0,
+        "max_vif": 1.559
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": -486.46647,
+          "se_hac": 297.81298,
+          "t_stat": -1.633,
+          "p_value": 0.10237,
+          "sig_5pct": false,
+          "vif": null
+        },
+        {
+          "variavel": "anomalia_temperatura",
+          "coef": -27.43878,
+          "se_hac": 9.01719,
+          "t_stat": -3.043,
+          "p_value": 0.00234,
+          "sig_5pct": true,
+          "vif": 1.44
+        },
+        {
+          "variavel": "oni",
+          "coef": 7.43741,
+          "se_hac": 2.86942,
+          "t_stat": 2.592,
+          "p_value": 0.00954,
+          "sig_5pct": true,
+          "vif": 1.284
+        },
+        {
+          "variavel": "anomalia_precipitacao",
+          "coef": -0.08784,
+          "se_hac": 0.07558,
+          "t_stat": -1.162,
+          "p_value": 0.24517,
+          "sig_5pct": false,
+          "vif": 1.366
+        },
+        {
+          "variavel": "log_renda_ce",
+          "coef": 68.29064,
+          "se_hac": 37.55595,
+          "t_stat": 1.818,
+          "p_value": 0.06901,
+          "sig_5pct": false,
+          "vif": 1.147
+        },
+        {
+          "variavel": "selic_anualizada_pct",
+          "coef": -3.03963,
+          "se_hac": 1.48276,
+          "t_stat": -2.05,
+          "p_value": 0.04037,
+          "sig_5pct": true,
+          "vif": 1.526
+        },
+        {
+          "variavel": "cambio_yoy_pct",
+          "coef": -0.77437,
+          "se_hac": 0.32825,
+          "t_stat": -2.359,
+          "p_value": 0.01832,
+          "sig_5pct": true,
+          "vif": 1.559
+        },
+        {
+          "variavel": "dummy_covid",
+          "coef": -60.05909,
+          "se_hac": 9.90196,
+          "t_stat": -6.065,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 1.246
+        }
+      ]
+    }
+  },
+  "regressoes_precos": {
+    "P1_ipca_ar_rmf_12m": {
+      "modelo": "P1_Preco_IPCA_AR_RMF_12m_2020_2026",
+      "y": "ipca_ar_rmf_acum12m",
+      "n": 72,
+      "r2": 0.6277,
+      "r2_adj": 0.5933,
+      "aic": 435.13,
+      "bic": 451.07,
+      "f_p_value": 0.0,
+      "diagnosticos": {
+        "durbin_watson": 1.319,
+        "breusch_godfrey_lag3_p": 0.00065,
+        "breusch_pagan_p": 0.17564,
+        "jarque_bera_p": 0.01098,
+        "max_vif": 8.516
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": 19.4064,
+          "se_hac": 5.48256,
+          "t_stat": 3.54,
+          "p_value": 0.0004,
+          "sig_5pct": true,
+          "vif": null
+        },
+        {
+          "variavel": "interesse_ar_residuo_pct",
+          "coef": 0.12609,
+          "se_hac": 0.05754,
+          "t_stat": 2.191,
+          "p_value": 0.02844,
+          "sig_5pct": true,
+          "vif": 2.024
+        },
+        {
+          "variavel": "anomalia_temperatura",
+          "coef": -9.18165,
+          "se_hac": 2.30487,
+          "t_stat": -3.984,
+          "p_value": 7e-05,
+          "sig_5pct": true,
+          "vif": 1.97
+        },
+        {
+          "variavel": "cambio_yoy_pct",
+          "coef": 0.06966,
+          "se_hac": 0.06844,
+          "t_stat": 1.018,
+          "p_value": 0.30875,
+          "sig_5pct": false,
+          "vif": 1.466
+        },
+        {
+          "variavel": "ipca_geral_rmf_acum12m",
+          "coef": 1.20192,
+          "se_hac": 0.64448,
+          "t_stat": 1.865,
+          "p_value": 0.06219,
+          "sig_5pct": false,
+          "vif": 4.557
+        },
+        {
+          "variavel": "selic_anualizada_pct",
+          "coef": -1.65795,
+          "se_hac": 0.27731,
+          "t_stat": -5.979,
+          "p_value": 0.0,
+          "sig_5pct": true,
+          "vif": 4.162
+        },
+        {
+          "variavel": "dummy_pandemia_choque_oferta",
+          "coef": -8.4131,
+          "se_hac": 3.75835,
+          "t_stat": -2.239,
+          "p_value": 0.02519,
+          "sig_5pct": true,
+          "vif": 8.516
+        }
+      ]
+    },
+    "P2_ipca_ar_br_12m": {
+      "modelo": "P2_Preco_IPCA_AR_Brasil_12m_2015_2026",
+      "y": "ipca_ar_br_acum12m",
+      "n": 120,
+      "r2": 0.2873,
+      "r2_adj": 0.2495,
+      "aic": 798.28,
+      "bic": 817.79,
+      "f_p_value": 0.006734,
+      "diagnosticos": {
+        "durbin_watson": 0.278,
+        "breusch_godfrey_lag3_p": 0.0,
+        "breusch_pagan_p": 0.02728,
+        "jarque_bera_p": 0.30709,
+        "max_vif": 3.876
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": 3.41933,
+          "se_hac": 3.17383,
+          "t_stat": 1.077,
+          "p_value": 0.28132,
+          "sig_5pct": false,
+          "vif": null
+        },
+        {
+          "variavel": "interesse_ar_residuo_pct",
+          "coef": 0.24047,
+          "se_hac": 0.10291,
+          "t_stat": 2.337,
+          "p_value": 0.01946,
+          "sig_5pct": true,
+          "vif": 1.824
+        },
+        {
+          "variavel": "anomalia_temperatura",
+          "coef": -2.3527,
+          "se_hac": 1.90735,
+          "t_stat": -1.233,
+          "p_value": 0.21739,
+          "sig_5pct": false,
+          "vif": 1.588
+        },
+        {
+          "variavel": "cambio_yoy_pct",
+          "coef": -0.07474,
+          "se_hac": 0.07294,
+          "t_stat": -1.025,
+          "p_value": 0.30546,
+          "sig_5pct": false,
+          "vif": 1.345
+        },
+        {
+          "variavel": "ipca_geral_br_acum12m",
+          "coef": 1.68178,
+          "se_hac": 0.62492,
+          "t_stat": 2.691,
+          "p_value": 0.00712,
+          "sig_5pct": true,
+          "vif": 2.877
+        },
+        {
+          "variavel": "selic_anualizada_pct",
+          "coef": -0.6887,
+          "se_hac": 0.30301,
+          "t_stat": -2.273,
+          "p_value": 0.02304,
+          "sig_5pct": true,
+          "vif": 2.964
+        },
+        {
+          "variavel": "dummy_pandemia_choque_oferta",
+          "coef": -1.76204,
+          "se_hac": 4.7513,
+          "t_stat": -0.371,
+          "p_value": 0.71075,
+          "sig_5pct": false,
+          "vif": 3.876
+        }
+      ]
+    },
+    "P3_ipca_ar_rmf_mom": {
+      "modelo": "P3_Preco_IPCA_AR_RMF_MoM_2020_2026",
+      "y": "ipca_ar_rmf_mom",
+      "n": 83,
+      "r2": 0.1092,
+      "r2_adj": 0.0129,
+      "aic": 414.3,
+      "bic": 436.07,
+      "f_p_value": 0.544776,
+      "diagnosticos": {
+        "durbin_watson": 2.166,
+        "breusch_godfrey_lag3_p": 0.08214,
+        "breusch_pagan_p": 0.30444,
+        "jarque_bera_p": 0.0,
+        "max_vif": 2.359
+      },
+      "coeficientes": [
+        {
+          "variavel": "const",
+          "coef": -0.1667,
+          "se_hac": 0.36211,
+          "t_stat": -0.46,
+          "p_value": 0.64527,
+          "sig_5pct": false,
+          "vif": null
+        },
+        {
+          "variavel": "interesse_ar_residuo_pct",
+          "coef": 0.04024,
+          "se_hac": 0.03886,
+          "t_stat": 1.036,
+          "p_value": 0.30041,
+          "sig_5pct": false,
+          "vif": 2.359
+        },
+        {
+          "variavel": "busca_residuo_lag1",
+          "coef": -0.01063,
+          "se_hac": 0.02287,
+          "t_stat": -0.465,
+          "p_value": 0.64195,
+          "sig_5pct": false,
+          "vif": 1.696
+        },
+        {
+          "variavel": "anomalia_temperatura",
+          "coef": -1.74161,
+          "se_hac": 1.11108,
+          "t_stat": -1.567,
+          "p_value": 0.117,
+          "sig_5pct": false,
+          "vif": 1.699
+        },
+        {
+          "variavel": "cambio_mom_pct",
+          "coef": 0.10211,
+          "se_hac": 0.12504,
+          "t_stat": 0.817,
+          "p_value": 0.41415,
+          "sig_5pct": false,
+          "vif": 1.156
+        },
+        {
+          "variavel": "cambio_mom_lag1",
+          "coef": -0.0085,
+          "se_hac": 0.06195,
+          "t_stat": -0.137,
+          "p_value": 0.89087,
+          "sig_5pct": false,
+          "vif": 1.135
+        },
+        {
+          "variavel": "ipca_geral_rmf_mom",
+          "coef": 1.32577,
+          "se_hac": 0.66454,
+          "t_stat": 1.995,
+          "p_value": 0.04604,
+          "sig_5pct": true,
+          "vif": 1.403
+        },
+        {
+          "variavel": "mes_sin",
+          "coef": -0.82379,
+          "se_hac": 0.4797,
+          "t_stat": -1.717,
+          "p_value": 0.08592,
+          "sig_5pct": false,
+          "vif": 1.142
+        },
+        {
+          "variavel": "mes_cos",
+          "coef": 0.50387,
+          "se_hac": 0.33465,
+          "t_stat": 1.506,
+          "p_value": 0.13215,
+          "sig_5pct": false,
+          "vif": 1.179
+        }
+      ]
+    }
+  },
+  "series_temporais_backtest_12m": {
+    "periodo_teste": "2025-11 a 2026-10",
+    "sazonal_naive": {
+      "mae": 3.917,
+      "rmse": 5.156,
+      "mape_pct": 8.08
+    },
+    "sarima": {
+      "mae": 3.159,
+      "rmse": 3.78,
+      "mape_pct": 6.62
+    },
+    "sarimax_clima": {
+      "mae": 3.717,
+      "rmse": 4.371,
+      "mape_pct": 7.71
+    }
+  },
+  "cenarios_2027_resumo": {
+    "media_cenario_neutro": 58.46,
+    "media_cenario_el_nino": 70.83,
+    "diferenca_el_nino_vs_neutro_pct": 21.16,
+    "pico_mes_2027": "2027-11"
+  }
+}

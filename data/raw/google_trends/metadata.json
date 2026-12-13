@@ -1,0 +1,125 @@
+{
+  "source": "Google Trends (API pública de widgets web)",
+  "timeframe_requested": "2015-01-01 2026-12-01",
+  "granularity_note": "No Brasil, o Google Trends oferece filtro temporal até o nível estadual (BR-CE), sem suporte a série histórica municipal para Fortaleza.",
+  "downloaded_at_utc": "2026-12-12T16:11:09.303056+00:00",
+  "individual_series": {
+    "ar_condicionado_br_ce": {
+      "keyword": "ar condicionado",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 144,
+      "local_file": "data\\raw\\google_trends\\trends_ar_condicionado_br_ce.csv"
+    },
+    "comprar_ar_condicionado_br_ce": {
+      "keyword": "comprar ar condicionado",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 79,
+      "local_file": "data\\raw\\google_trends\\trends_comprar_ar_condicionado_br_ce.csv"
+    },
+    "ar_condicionado_inverter_br_ce": {
+      "keyword": "ar condicionado inverter",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 144,
+      "local_file": "data\\raw\\google_trends\\trends_ar_condicionado_inverter_br_ce.csv"
+    },
+    "ar_condicionado_convencional_br_ce": {
+      "keyword": "ar condicionado convencional",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 41,
+      "local_file": "data\\raw\\google_trends\\trends_ar_condicionado_convencional_br_ce.csv"
+    },
+    "ar_condicionado_9000_btus_br_ce": {
+      "keyword": "ar condicionado 9000",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 144,
+      "local_file": "data\\raw\\google_trends\\trends_ar_condicionado_9000_btus_br_ce.csv"
+    },
+    "ar_condicionado_12000_btus_br_ce": {
+      "keyword": "ar condicionado 12000",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 144,
+      "local_file": "data\\raw\\google_trends\\trends_ar_condicionado_12000_btus_br_ce.csv"
+    },
+    "ar_condicionado_18000_btus_br_ce": {
+      "keyword": "ar condicionado 18000",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 128,
+      "local_file": "data\\raw\\google_trends\\trends_ar_condicionado_18000_btus_br_ce.csv"
+    },
+    "instalacao_ar_condicionado_br_ce": {
+      "keyword": "instalação ar condicionado",
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 143,
+      "local_file": "data\\raw\\google_trends\\trends_instalacao_ar_condicionado_br_ce.csv"
+    },
+    "ar_condicionado_br": {
+      "keyword": "ar condicionado",
+      "geo": "BR",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "non_zero_months": 144,
+      "local_file": "data\\raw\\google_trends\\trends_ar_condicionado_br.csv"
+    }
+  },
+  "comparative_bundles": {
+    "comparativo_btus": {
+      "keywords": [
+        "ar condicionado 9000",
+        "ar condicionado 12000",
+        "ar condicionado 18000"
+      ],
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "local_file": "data\\raw\\google_trends\\trends_comparativo_btus_br_ce.csv"
+    },
+    "comparativo_tecnologia": {
+      "keywords": [
+        "ar condicionado inverter",
+        "ar condicionado convencional"
+      ],
+      "geo": "BR-CE",
+      "status": "downloaded",
+      "rows": 144,
+      "first_date": "2015-01-01",
+      "last_date": "2026-12-01",
+      "local_file": "data\\raw\\google_trends\\trends_comparativo_tecnologia_br_ce.csv"
+    }
+  }
+}

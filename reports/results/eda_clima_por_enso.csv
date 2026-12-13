@@ -1,0 +1,4 @@
+fase_enso,n_meses,temp_media,temp_max,anomalia_media,anomalia_mediana,anomalia_dp,dias_calor_medio,precipitacao_media,umidade_media
+El Niño,50,27.456,31.628,0.103,0.084,0.403,12.66,144.829,72.306
+La Niña,30,27.42,31.753,-0.097,-0.132,0.441,15.467,129.934,71.559
+Neutro,62,27.207,31.79,0.02,0.006,0.302,14.113,118.656,71.228

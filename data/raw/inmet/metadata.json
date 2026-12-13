@@ -1,0 +1,177 @@
+{
+  "source": "INMET - Instituto Nacional de Meteorologia (Dados Históricos Anuais)",
+  "station_target": "A305 - FORTALEZA (CE)",
+  "downloaded_at_utc": "2026-12-12T16:04:47.209523+00:00",
+  "ce_stations_catalog": {
+    "automaticas": 15,
+    "convencionais": 2
+  },
+  "years": [
+    {
+      "year": 2015,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2015.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "2015/INMET_NE_CE_A305_FORTALEZA_01-01-2015_A_31-12-2015.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2015_A_31-12-2015.CSV",
+          "size_bytes": 837980
+        }
+      ],
+      "ce_stations_count": 14
+    },
+    {
+      "year": 2016,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2016.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "2016/INMET_NE_CE_A305_FORTALEZA_01-01-2016_A_31-12-2016.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2016_A_31-12-2016.CSV",
+          "size_bytes": 884390
+        }
+      ],
+      "ce_stations_count": 14
+    },
+    {
+      "year": 2017,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2017.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "2017/INMET_NE_CE_A305_FORTALEZA_01-01-2017_A_31-12-2017.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2017_A_31-12-2017.CSV",
+          "size_bytes": 838360
+        }
+      ],
+      "ce_stations_count": 14
+    },
+    {
+      "year": 2018,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2018.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "2018/INMET_NE_CE_A305_FORTALEZA_01-01-2018_A_31-12-2018.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2018_A_31-12-2018.CSV",
+          "size_bytes": 840774
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2019,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2019.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "2019/INMET_NE_CE_A305_FORTALEZA_01-01-2019_A_31-12-2019.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2019_A_31-12-2019.CSV",
+          "size_bytes": 705654
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2020,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2020.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "INMET_NE_CE_A305_FORTALEZA_01-01-2020_A_31-12-2020.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2020_A_31-12-2020.CSV",
+          "size_bytes": 848077
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2021,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2021.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "INMET_NE_CE_A305_FORTALEZA_01-01-2021_A_31-12-2021.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2021_A_31-12-2021.CSV",
+          "size_bytes": 811148
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2022,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2022.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "INMET_NE_CE_A305_FORTALEZA_01-01-2022_A_31-12-2022.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2022_A_31-12-2022.CSV",
+          "size_bytes": 839747
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2023,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2023.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "INMET_NE_CE_A305_FORTALEZA_01-01-2023_A_31-12-2023.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2023_A_31-12-2023.CSV",
+          "size_bytes": 830571
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2024,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2024.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "INMET_NE_CE_A305_FORTALEZA_01-01-2024_A_31-12-2024.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2024_A_31-12-2024.CSV",
+          "size_bytes": 492298
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2025,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2025.zip",
+      "status": "downloaded",
+      "files": [
+        {
+          "zip_member": "2025/INMET_NE_CE_A305_FORTALEZA_01-01-2025_A_31-12-2025.CSV",
+          "local_file": "data\\raw\\inmet\\INMET_NE_CE_A305_FORTALEZA_01-01-2025_A_31-12-2025.CSV",
+          "size_bytes": 342680
+        }
+      ],
+      "ce_stations_count": 16
+    },
+    {
+      "year": 2026,
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2026.zip",
+      "status": "station_absent_in_zip",
+      "files": [],
+      "ce_stations_count": 14,
+      "ce_stations_sample": [
+        "INMET_NE_CE_A306_SOBRAL_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A314_GUARAMIRANGA_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A315_BARBALHA_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A319_IGUATU_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A324_TAUA_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A325_QUIXERAMOBIM_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A332_MORADA NOVA_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A342_CRATEUS_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A347_CAMPOS SALES_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A358_JAGUARIBE_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A359_ITAPIPOCA_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A360_ACARAU_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A368_TIANGUA_01-01-2026_A_30-11-2026.CSV",
+        "INMET_NE_CE_A369_QUIXADA_01-01-2026_A_30-11-2026.CSV"
+      ]
+    }
+  ]
+}

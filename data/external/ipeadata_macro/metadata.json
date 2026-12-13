@@ -1,0 +1,26 @@
+{
+  "source": "IPEADATA - API OData4",
+  "downloaded_at_utc": "2026-12-12T16:06:12.523973+00:00",
+  "series": {
+    "usd_brl_venda_media": {
+      "code": "BM12_ERV12",
+      "description": "Taxa de câmbio comercial para venda: real (R$) / dólar americano (US$) - média mensal",
+      "status": "downloaded",
+      "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='BM12_ERV12')?$filter=VALDATA ge 2015-01-01T00:00:00Z",
+      "records": 1142,
+      "first_date": "1930-01-01",
+      "last_date": "2026-11-01",
+      "raw_file": "data\\external\\ipeadata_macro\\usd_brl_venda_media_BM12_ERV12.json"
+    },
+    "selic_mensal": {
+      "code": "BM12_TJOVER12",
+      "description": "Taxa de juros - Over / Selic - (% a.m.)",
+      "status": "downloaded",
+      "url": "http://www.ipeadata.gov.br/api/odata4/ValoresSerie(SERCODIGO='BM12_TJOVER12')?$filter=VALDATA ge 2015-01-01T00:00:00Z",
+      "records": 633,
+      "first_date": "1974-01-01",
+      "last_date": "2026-12-01",
+      "raw_file": "data\\external\\ipeadata_macro\\selic_mensal_BM12_TJOVER12.json"
+    }
+  }
+}

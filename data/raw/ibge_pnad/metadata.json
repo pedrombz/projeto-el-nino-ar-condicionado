@@ -1,0 +1,33 @@
+{
+  "source": "IBGE - PNAD Contínua Trimestral (SIDRA Tabela 5439)",
+  "downloaded_at_utc": "2026-12-12T16:11:06.934830+00:00",
+  "period_start": 201501,
+  "period_end": 202603,
+  "variable": "5932 - Rendimento médio mensal real habitualmente recebido no trabalho principal (R$)",
+  "localidades": [
+    "Brasil (N1[1])",
+    "Ceará (N3[23])",
+    "RM Fortaleza (N7[2301])",
+    "Fortaleza (N6[2304400])"
+  ],
+  "coverage": {
+    "N1_1_Brasil": {
+      "valid_quarters": 47,
+      "total_quarters": 47
+    },
+    "N3_23_Ceará": {
+      "valid_quarters": 47,
+      "total_quarters": 47
+    },
+    "N7_2301_Fortaleza (CE)": {
+      "valid_quarters": 39,
+      "total_quarters": 47
+    },
+    "N6_2304400_Fortaleza (CE)": {
+      "valid_quarters": 39,
+      "total_quarters": 47
+    }
+  },
+  "url": "https://servicodados.ibge.gov.br/api/v3/agregados/5439/periodos/201501|201502|201503|201504|201601|201602|201603|201604|201701|201702|201703|201704|201801|201802|201803|201804|201901|201902|201903|201904|202001|202002|202003|202004|202101|202102|202103|202104|202201|202202|202203|202204|202301|202302|202303|202304|202401|202402|202403|202404|202501|202502|202503|202504|202601|202602|202603/variaveis/5932?localidades=N1[all]|N3[23]|N7[2301]|N6[2304400]&classificacao=12029[99383]",
+  "raw_file": "data\\raw\\ibge_pnad\\pnad_5439_renda_real_fortaleza_ce_br_201501_202603.json"
+}

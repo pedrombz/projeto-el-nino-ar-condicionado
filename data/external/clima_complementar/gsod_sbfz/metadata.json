@@ -1,0 +1,89 @@
+{
+  "source": "NOAA NCEI Global Summary of the Day (GSOD)",
+  "station": "823980-99999 - FORTALEZA / PINTO MARTINS INTL (SBFZ)",
+  "downloaded_at_utc": "2026-12-12T16:08:40.991474+00:00",
+  "years": [
+    {
+      "year": 2015,
+      "status": "downloaded",
+      "rows": 365,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2015/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2015.csv"
+    },
+    {
+      "year": 2016,
+      "status": "downloaded",
+      "rows": 366,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2016/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2016.csv"
+    },
+    {
+      "year": 2017,
+      "status": "downloaded",
+      "rows": 365,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2017/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2017.csv"
+    },
+    {
+      "year": 2018,
+      "status": "downloaded",
+      "rows": 365,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2018/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2018.csv"
+    },
+    {
+      "year": 2019,
+      "status": "downloaded",
+      "rows": 365,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2019/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2019.csv"
+    },
+    {
+      "year": 2020,
+      "status": "downloaded",
+      "rows": 366,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2020/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2020.csv"
+    },
+    {
+      "year": 2021,
+      "status": "downloaded",
+      "rows": 362,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2021/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2021.csv"
+    },
+    {
+      "year": 2022,
+      "status": "downloaded",
+      "rows": 365,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2022/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2022.csv"
+    },
+    {
+      "year": 2023,
+      "status": "downloaded",
+      "rows": 365,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2023/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2023.csv"
+    },
+    {
+      "year": 2024,
+      "status": "downloaded",
+      "rows": 355,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2024/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2024.csv"
+    },
+    {
+      "year": 2025,
+      "status": "downloaded",
+      "rows": 236,
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2025/82398099999.csv",
+      "local_file": "data\\external\\clima_complementar\\gsod_sbfz\\gsod_823980_sbfz_2025.csv"
+    },
+    {
+      "year": 2026,
+      "status": "unavailable_404",
+      "url": "https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/2026/82398099999.csv"
+    }
+  ]
+}

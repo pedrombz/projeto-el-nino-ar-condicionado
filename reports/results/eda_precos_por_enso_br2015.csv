@@ -1,0 +1,4 @@
+fase_enso,n_meses,ipca_ar_br_mom_medio,ipca_geral_br_mom_medio,ipca_eletro_rmf_mom_medio,spread_ar_vs_geral_br_pp
+El Niño,50,0.593,0.488,0.206,0.105
+La Niña,30,0.689,0.593,0.928,0.096
+Neutro,62,-0.04,0.357,-0.053,-0.397

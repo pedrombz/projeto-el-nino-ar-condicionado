@@ -1,0 +1,14 @@
+{
+  "vendas_semestral_1s2026": {
+    "status": "downloaded",
+    "url": "https://eletros.org.br/wp-content/uploads/2026/08/Relatorio-de-Vendas-Eletros_Semestral_ate-1oSemestre-2026.pdf",
+    "size_bytes": 2102074,
+    "local_file": "data\\raw\\eletros\\Relatorio-de-Vendas-Eletros_Semestral_ate-1oSemestre-2026.pdf"
+  },
+  "producao_zfm_1s2026": {
+    "status": "downloaded",
+    "url": "https://eletros.org.br/wp-content/uploads/2026/08/Relatorio-de-Producao-ZFM_Semestral_1oS_2026_site.pdf",
+    "size_bytes": 1013239,
+    "local_file": "data\\raw\\eletros\\Relatorio-de-Producao-ZFM_Semestral_1oS_2026_site.pdf"
+  }
+}

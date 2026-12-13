@@ -1,0 +1,20 @@
+par,x,y,regime,n,pearson_r,pearson_p,spearman_rho,spearman_p,sig_5pct
+Temperatura média × Interesse busca (nível),temp_media,interesse_ar,Nivel,143,0.5261,0.0,0.4103,0.0,True
+Anomalia térmica × Busca dessazonalizada/sem tendência,anomalia_temperatura,interesse_ar_residuo_pct,Dessazonalizado,143,0.4701,0.0,0.3881,0.0,True
+[Sensibilidade A305 pura] Anomalia A305 × Busca dessaz.,a305_anomalia_temperatura,interesse_ar_residuo_pct,Sensibilidade,99,0.536,0.0,0.4647,0.0,True
+Temperatura média × Volume PMC Eletrodomésticos CE,temp_media,volume_varejo,Nivel,142,0.1435,0.08843,0.1043,0.21662,False
+Anomalia térmica × PMC Eletrodomésticos CE (YoY %),anomalia_temperatura,pmc_volume_eletro_ce_yoy_pct,Dessazonalizado,142,-0.1686,0.04494,-0.2504,0.00266,True
+ONI × Temperatura média Fortaleza (nível),oni,temp_media,Nivel,142,0.0787,0.35174,-0.0228,0.78771,False
+ONI × Anomalia térmica Fortaleza,oni,anomalia_temperatura,Dessazonalizado,142,0.1825,0.0297,0.1262,0.13449,True
+[Sensibilidade A305 pura] ONI × Anomalia A305,oni,a305_anomalia_temperatura,Sensibilidade,99,0.1901,0.05954,0.1746,0.08392,False
+ONI × Interesse busca Ceará (nível),oni,interesse_ar,Nivel,142,0.0906,0.28352,-0.0373,0.65947,False
+ONI × Busca dessazonalizada/sem tendência,oni,interesse_ar_residuo_pct,Dessazonalizado,142,0.4038,0.0,0.4425,0.0,True
+Interesse busca × IPCA Ar-condicionado RMF (mensal %),interesse_ar,ipca_ar_rmf_mom,Nivel,83,0.0101,0.92744,-0.0774,0.48698,False
+Busca dessaz. × IPCA Ar-condicionado RMF (mensal %),interesse_ar_residuo_pct,ipca_ar_rmf_mom,Dessazonalizado,83,0.0504,0.6512,-0.0239,0.83042,False
+Interesse busca × IPCA Ar-condicionado RMF (acum. 12m),interesse_ar,ipca_ar_rmf_acum12m,Nivel,72,-0.4519,7e-05,-0.5671,0.0,True
+PMC Eletrodomésticos CE (YoY) × IPCA Ar-condicionado RMF (12m),pmc_volume_eletro_ce_yoy_pct,ipca_ar_rmf_acum12m,Dessazonalizado,71,0.2827,0.01692,-0.0337,0.78011,True
+Precipitação mensal × Interesse busca (nível),precipitacao,interesse_ar,Nivel,143,-0.1089,0.19538,-0.1069,0.20393,False
+Anomalia precipitação × Busca dessaz./sem tendência,anomalia_precipitacao,interesse_ar_residuo_pct,Dessazonalizado,143,-0.1705,0.0418,-0.1344,0.10951,True
+Precipitação mensal × Volume PMC Eletrodomésticos CE,precipitacao,volume_varejo,Nivel,142,-0.2314,0.00559,-0.1229,0.14501,True
+Câmbio USD/BRL (YoY %) × IPCA Ar-condicionado RMF (12m),cambio_yoy_pct,ipca_ar_rmf_acum12m,Controle_Custos,72,0.3278,0.00494,0.3302,0.00462,True
+Câmbio USD/BRL (YoY %) × IPCA Ar-condicionado Brasil (12m),cambio_yoy_pct,ipca_ar_br_acum12m,Controle_Custos,120,0.0272,0.76844,0.0273,0.76709,False

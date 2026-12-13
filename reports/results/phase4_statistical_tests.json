@@ -1,0 +1,880 @@
+{
+  "correlacoes": [
+    {
+      "par": "Temperatura média × Interesse busca (nível)",
+      "x": "temp_media",
+      "y": "interesse_ar",
+      "regime": "Nivel",
+      "n": 143,
+      "pearson_r": 0.5261,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.4103,
+      "spearman_p": 0.0,
+      "sig_5pct": true
+    },
+    {
+      "par": "Anomalia térmica × Busca dessazonalizada/sem tendência",
+      "x": "anomalia_temperatura",
+      "y": "interesse_ar_residuo_pct",
+      "regime": "Dessazonalizado",
+      "n": 143,
+      "pearson_r": 0.4701,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.3881,
+      "spearman_p": 0.0,
+      "sig_5pct": true
+    },
+    {
+      "par": "[Sensibilidade A305 pura] Anomalia A305 × Busca dessaz.",
+      "x": "a305_anomalia_temperatura",
+      "y": "interesse_ar_residuo_pct",
+      "regime": "Sensibilidade",
+      "n": 99,
+      "pearson_r": 0.536,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.4647,
+      "spearman_p": 0.0,
+      "sig_5pct": true
+    },
+    {
+      "par": "Temperatura média × Volume PMC Eletrodomésticos CE",
+      "x": "temp_media",
+      "y": "volume_varejo",
+      "regime": "Nivel",
+      "n": 142,
+      "pearson_r": 0.1435,
+      "pearson_p": 0.08843,
+      "spearman_rho": 0.1043,
+      "spearman_p": 0.21662,
+      "sig_5pct": false
+    },
+    {
+      "par": "Anomalia térmica × PMC Eletrodomésticos CE (YoY %)",
+      "x": "anomalia_temperatura",
+      "y": "pmc_volume_eletro_ce_yoy_pct",
+      "regime": "Dessazonalizado",
+      "n": 142,
+      "pearson_r": -0.1686,
+      "pearson_p": 0.04494,
+      "spearman_rho": -0.2504,
+      "spearman_p": 0.00266,
+      "sig_5pct": true
+    },
+    {
+      "par": "ONI × Temperatura média Fortaleza (nível)",
+      "x": "oni",
+      "y": "temp_media",
+      "regime": "Nivel",
+      "n": 142,
+      "pearson_r": 0.0787,
+      "pearson_p": 0.35174,
+      "spearman_rho": -0.0228,
+      "spearman_p": 0.78771,
+      "sig_5pct": false
+    },
+    {
+      "par": "ONI × Anomalia térmica Fortaleza",
+      "x": "oni",
+      "y": "anomalia_temperatura",
+      "regime": "Dessazonalizado",
+      "n": 142,
+      "pearson_r": 0.1825,
+      "pearson_p": 0.0297,
+      "spearman_rho": 0.1262,
+      "spearman_p": 0.13449,
+      "sig_5pct": true
+    },
+    {
+      "par": "[Sensibilidade A305 pura] ONI × Anomalia A305",
+      "x": "oni",
+      "y": "a305_anomalia_temperatura",
+      "regime": "Sensibilidade",
+      "n": 99,
+      "pearson_r": 0.1901,
+      "pearson_p": 0.05954,
+      "spearman_rho": 0.1746,
+      "spearman_p": 0.08392,
+      "sig_5pct": false
+    },
+    {
+      "par": "ONI × Interesse busca Ceará (nível)",
+      "x": "oni",
+      "y": "interesse_ar",
+      "regime": "Nivel",
+      "n": 142,
+      "pearson_r": 0.0906,
+      "pearson_p": 0.28352,
+      "spearman_rho": -0.0373,
+      "spearman_p": 0.65947,
+      "sig_5pct": false
+    },
+    {
+      "par": "ONI × Busca dessazonalizada/sem tendência",
+      "x": "oni",
+      "y": "interesse_ar_residuo_pct",
+      "regime": "Dessazonalizado",
+      "n": 142,
+      "pearson_r": 0.4038,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.4425,
+      "spearman_p": 0.0,
+      "sig_5pct": true
+    },
+    {
+      "par": "Interesse busca × IPCA Ar-condicionado RMF (mensal %)",
+      "x": "interesse_ar",
+      "y": "ipca_ar_rmf_mom",
+      "regime": "Nivel",
+      "n": 83,
+      "pearson_r": 0.0101,
+      "pearson_p": 0.92744,
+      "spearman_rho": -0.0774,
+      "spearman_p": 0.48698,
+      "sig_5pct": false
+    },
+    {
+      "par": "Busca dessaz. × IPCA Ar-condicionado RMF (mensal %)",
+      "x": "interesse_ar_residuo_pct",
+      "y": "ipca_ar_rmf_mom",
+      "regime": "Dessazonalizado",
+      "n": 83,
+      "pearson_r": 0.0504,
+      "pearson_p": 0.6512,
+      "spearman_rho": -0.0239,
+      "spearman_p": 0.83042,
+      "sig_5pct": false
+    },
+    {
+      "par": "Interesse busca × IPCA Ar-condicionado RMF (acum. 12m)",
+      "x": "interesse_ar",
+      "y": "ipca_ar_rmf_acum12m",
+      "regime": "Nivel",
+      "n": 72,
+      "pearson_r": -0.4519,
+      "pearson_p": 7e-05,
+      "spearman_rho": -0.5671,
+      "spearman_p": 0.0,
+      "sig_5pct": true
+    },
+    {
+      "par": "PMC Eletrodomésticos CE (YoY) × IPCA Ar-condicionado RMF (12m)",
+      "x": "pmc_volume_eletro_ce_yoy_pct",
+      "y": "ipca_ar_rmf_acum12m",
+      "regime": "Dessazonalizado",
+      "n": 71,
+      "pearson_r": 0.2827,
+      "pearson_p": 0.01692,
+      "spearman_rho": -0.0337,
+      "spearman_p": 0.78011,
+      "sig_5pct": true
+    },
+    {
+      "par": "Precipitação mensal × Interesse busca (nível)",
+      "x": "precipitacao",
+      "y": "interesse_ar",
+      "regime": "Nivel",
+      "n": 143,
+      "pearson_r": -0.1089,
+      "pearson_p": 0.19538,
+      "spearman_rho": -0.1069,
+      "spearman_p": 0.20393,
+      "sig_5pct": false
+    },
+    {
+      "par": "Anomalia precipitação × Busca dessaz./sem tendência",
+      "x": "anomalia_precipitacao",
+      "y": "interesse_ar_residuo_pct",
+      "regime": "Dessazonalizado",
+      "n": 143,
+      "pearson_r": -0.1705,
+      "pearson_p": 0.0418,
+      "spearman_rho": -0.1344,
+      "spearman_p": 0.10951,
+      "sig_5pct": true
+    },
+    {
+      "par": "Precipitação mensal × Volume PMC Eletrodomésticos CE",
+      "x": "precipitacao",
+      "y": "volume_varejo",
+      "regime": "Nivel",
+      "n": 142,
+      "pearson_r": -0.2314,
+      "pearson_p": 0.00559,
+      "spearman_rho": -0.1229,
+      "spearman_p": 0.14501,
+      "sig_5pct": true
+    },
+    {
+      "par": "Câmbio USD/BRL (YoY %) × IPCA Ar-condicionado RMF (12m)",
+      "x": "cambio_yoy_pct",
+      "y": "ipca_ar_rmf_acum12m",
+      "regime": "Controle_Custos",
+      "n": 72,
+      "pearson_r": 0.3278,
+      "pearson_p": 0.00494,
+      "spearman_rho": 0.3302,
+      "spearman_p": 0.00462,
+      "sig_5pct": true
+    },
+    {
+      "par": "Câmbio USD/BRL (YoY %) × IPCA Ar-condicionado Brasil (12m)",
+      "x": "cambio_yoy_pct",
+      "y": "ipca_ar_br_acum12m",
+      "regime": "Controle_Custos",
+      "n": 120,
+      "pearson_r": 0.0272,
+      "pearson_p": 0.76844,
+      "spearman_rho": 0.0273,
+      "spearman_p": 0.76709,
+      "sig_5pct": false
+    }
+  ],
+  "comparacoes_enso": [
+    {
+      "variavel": "anomalia_temperatura",
+      "descricao": "Anomalia térmica Fortaleza (°C)",
+      "n_total": 142,
+      "grupos": {
+        "El Niño": {
+          "n": 50,
+          "media": 0.1029,
+          "mediana": 0.0837,
+          "dp": 0.4025,
+          "ic95_boot_inf": -0.0538,
+          "ic95_boot_sup": 0.2482
+        },
+        "Neutro": {
+          "n": 62,
+          "media": 0.0196,
+          "mediana": 0.0056,
+          "dp": 0.3023,
+          "ic95_boot_inf": -0.0752,
+          "ic95_boot_sup": 0.0974
+        },
+        "La Niña": {
+          "n": 30,
+          "media": -0.0972,
+          "mediana": -0.1318,
+          "dp": 0.4411,
+          "ic95_boot_inf": -0.3122,
+          "ic95_boot_sup": 0.127
+        }
+      },
+      "diferenca_el_nino_vs_la_nina": 0.2001,
+      "diferenca_el_nino_vs_neutro": 0.0833,
+      "variacao_pct_el_nino_vs_neutro": 425.0,
+      "kruskal_wallis_H": 3.4301,
+      "kruskal_wallis_p": 0.17995,
+      "mann_whitney_en_vs_ln_p": 0.06821,
+      "mann_whitney_en_vs_nt_p": 0.38476,
+      "hac_ols_el_nino_vs_neutro": {
+        "coef": 0.0762,
+        "se_hac": 0.092,
+        "p_value": 0.40726
+      },
+      "hac_ols_la_nina_vs_neutro": {
+        "coef": -0.1322,
+        "se_hac": 0.1272,
+        "p_value": 0.29887
+      }
+    },
+    {
+      "variavel": "a305_anomalia_temperatura",
+      "descricao": "Anomalia térmica A305 pura (°C — sensibilidade)",
+      "n_total": 99,
+      "grupos": {
+        "El Niño": {
+          "n": 34,
+          "media": 0.0898,
+          "mediana": 0.0407,
+          "dp": 0.3634,
+          "ic95_boot_inf": -0.0732,
+          "ic95_boot_sup": 0.2528
+        },
+        "Neutro": {
+          "n": 37,
+          "media": -0.0032,
+          "mediana": -0.0492,
+          "dp": 0.2938,
+          "ic95_boot_inf": -0.1239,
+          "ic95_boot_sup": 0.0913
+        },
+        "La Niña": {
+          "n": 28,
+          "media": -0.1048,
+          "mediana": -0.1549,
+          "dp": 0.4153,
+          "ic95_boot_inf": -0.2939,
+          "ic95_boot_sup": 0.0937
+        }
+      },
+      "diferenca_el_nino_vs_la_nina": 0.1946,
+      "diferenca_el_nino_vs_neutro": 0.093,
+      "variacao_pct_el_nino_vs_neutro": 2906.25,
+      "kruskal_wallis_H": 3.5879,
+      "kruskal_wallis_p": 0.1663,
+      "mann_whitney_en_vs_ln_p": 0.07131,
+      "mann_whitney_en_vs_nt_p": 0.30293,
+      "hac_ols_el_nino_vs_neutro": {
+        "coef": 0.0928,
+        "se_hac": 0.109,
+        "p_value": 0.39479
+      },
+      "hac_ols_la_nina_vs_neutro": {
+        "coef": -0.1057,
+        "se_hac": 0.1339,
+        "p_value": 0.43005
+      }
+    },
+    {
+      "variavel": "dias_calor",
+      "descricao": "Dias quentes no mês (T_máx ≥ 32 °C)",
+      "n_total": 142,
+      "grupos": {
+        "El Niño": {
+          "n": 50,
+          "media": 12.66,
+          "mediana": 12.0,
+          "dp": 9.7909,
+          "ic95_boot_inf": 8.6995,
+          "ic95_boot_sup": 16.5
+        },
+        "Neutro": {
+          "n": 62,
+          "media": 14.1129,
+          "mediana": 12.5,
+          "dp": 8.8875,
+          "ic95_boot_inf": 11.2254,
+          "ic95_boot_sup": 17.4032
+        },
+        "La Niña": {
+          "n": 30,
+          "media": 15.4667,
+          "mediana": 13.5,
+          "dp": 9.3909,
+          "ic95_boot_inf": 9.9992,
+          "ic95_boot_sup": 19.9667
+        }
+      },
+      "diferenca_el_nino_vs_la_nina": -2.8067,
+      "diferenca_el_nino_vs_neutro": -1.4529,
+      "variacao_pct_el_nino_vs_neutro": -10.29,
+      "kruskal_wallis_H": 1.8571,
+      "kruskal_wallis_p": 0.39512,
+      "mann_whitney_en_vs_ln_p": 0.23443,
+      "mann_whitney_en_vs_nt_p": 0.31354,
+      "hac_ols_el_nino_vs_neutro": {
+        "coef": -3.2915,
+        "se_hac": 1.7333,
+        "p_value": 0.05757
+      },
+      "hac_ols_la_nina_vs_neutro": {
+        "coef": -2.8088,
+        "se_hac": 1.3591,
+        "p_value": 0.03877
+      }
+    },
+    {
+      "variavel": "interesse_ar_residuo_pct",
+      "descricao": "Interesse busca CE dessazonalizado/sem tendência (%)",
+      "n_total": 142,
+      "grupos": {
+        "El Niño": {
+          "n": 50,
+          "media": 5.9257,
+          "mediana": 6.1785,
+          "dp": 14.0492,
+          "ic95_boot_inf": 0.6229,
+          "ic95_boot_sup": 11.2382
+        },
+        "Neutro": {
+          "n": 62,
+          "media": -1.2352,
+          "mediana": -2.6348,
+          "dp": 9.7064,
+          "ic95_boot_inf": -4.2852,
+          "ic95_boot_sup": 2.5628
+        },
+        "La Niña": {
+          "n": 30,
+          "media": -8.5331,
+          "mediana": -10.7729,
+          "dp": 9.9451,
+          "ic95_boot_inf": -12.3226,
+          "ic95_boot_sup": -4.1334
+        }
+      },
+      "diferenca_el_nino_vs_la_nina": 14.4588,
+      "diferenca_el_nino_vs_neutro": 7.1609,
+      "variacao_pct_el_nino_vs_neutro": 579.74,
+      "kruskal_wallis_H": 24.8649,
+      "kruskal_wallis_p": 0.0,
+      "mann_whitney_en_vs_ln_p": 1e-05,
+      "mann_whitney_en_vs_nt_p": 0.00492,
+      "hac_ols_el_nino_vs_neutro": {
+        "coef": 7.1073,
+        "se_hac": 3.288,
+        "p_value": 0.03065
+      },
+      "hac_ols_la_nina_vs_neutro": {
+        "coef": -7.4006,
+        "se_hac": 2.6999,
+        "p_value": 0.00612
+      }
+    },
+    {
+      "variavel": "pmc_volume_eletro_ce_yoy_pct",
+      "descricao": "PMC Volume Eletrodomésticos CE — YoY (%)",
+      "n_total": 142,
+      "grupos": {
+        "El Niño": {
+          "n": 50,
+          "media": 3.654,
+          "mediana": 4.3,
+          "dp": 22.1279,
+          "ic95_boot_inf": -5.0642,
+          "ic95_boot_sup": 13.6438
+        },
+        "Neutro": {
+          "n": 62,
+          "media": 0.9032,
+          "mediana": 1.1,
+          "dp": 32.6426,
+          "ic95_boot_inf": -8.648,
+          "ic95_boot_sup": 10.4071
+        },
+        "La Niña": {
+          "n": 30,
+          "media": 8.39,
+          "mediana": 1.65,
+          "dp": 49.8531,
+          "ic95_boot_inf": -6.2543,
+          "ic95_boot_sup": 25.2275
+        }
+      },
+      "diferenca_el_nino_vs_la_nina": -4.736,
+      "diferenca_el_nino_vs_neutro": 2.7508,
+      "variacao_pct_el_nino_vs_neutro": 304.56,
+      "kruskal_wallis_H": 0.5699,
+      "kruskal_wallis_p": 0.75206,
+      "mann_whitney_en_vs_ln_p": 0.80378,
+      "mann_whitney_en_vs_nt_p": 0.44149,
+      "hac_ols_el_nino_vs_neutro": {
+        "coef": 4.4353,
+        "se_hac": 6.1545,
+        "p_value": 0.47112
+      },
+      "hac_ols_la_nina_vs_neutro": {
+        "coef": 10.7099,
+        "se_hac": 9.6515,
+        "p_value": 0.26715
+      }
+    },
+    {
+      "variavel": "ipca_ar_rmf_mom",
+      "descricao": "IPCA Ar-condicionado RM Fortaleza — MoM (%, 2020–2026)",
+      "n_total": 82,
+      "grupos": {
+        "El Niño": {
+          "n": 20,
+          "media": -0.1205,
+          "mediana": -0.025,
+          "dp": 2.2609,
+          "ic95_boot_inf": -0.6651,
+          "ic95_boot_sup": 1.0131
+        },
+        "Neutro": {
+          "n": 37,
+          "media": -0.0038,
+          "mediana": -0.27,
+          "dp": 2.4092,
+          "ic95_boot_inf": -0.5938,
+          "ic95_boot_sup": 0.6638
+        },
+        "La Niña": {
+          "n": 25,
+          "media": 1.1076,
+          "mediana": 0.89,
+          "dp": 3.6068,
+          "ic95_boot_inf": -0.1121,
+          "ic95_boot_sup": 2.2125
+        }
+      },
+      "diferenca_el_nino_vs_la_nina": -1.2281,
+      "diferenca_el_nino_vs_neutro": -0.1167,
+      "variacao_pct_el_nino_vs_neutro": -3071.05,
+      "kruskal_wallis_H": 2.1385,
+      "kruskal_wallis_p": 0.34326,
+      "mann_whitney_en_vs_ln_p": 0.2049,
+      "mann_whitney_en_vs_nt_p": 0.76981,
+      "hac_ols_el_nino_vs_neutro": {
+        "coef": -0.2944,
+        "se_hac": 0.5989,
+        "p_value": 0.62303
+      },
+      "hac_ols_la_nina_vs_neutro": {
+        "coef": 0.9721,
+        "se_hac": 0.6419,
+        "p_value": 0.1299
+      }
+    },
+    {
+      "variavel": "ipca_ar_br_mom",
+      "descricao": "IPCA Ar-condicionado Brasil — MoM (%, 2015–2026)",
+      "n_total": 142,
+      "grupos": {
+        "El Niño": {
+          "n": 50,
+          "media": 0.593,
+          "mediana": 0.33,
+          "dp": 2.1134,
+          "ic95_boot_inf": -0.082,
+          "ic95_boot_sup": 1.4518
+        },
+        "Neutro": {
+          "n": 62,
+          "media": -0.0402,
+          "mediana": 0.01,
+          "dp": 1.3838,
+          "ic95_boot_inf": -0.4383,
+          "ic95_boot_sup": 0.3742
+        },
+        "La Niña": {
+          "n": 30,
+          "media": 0.6887,
+          "mediana": 0.74,
+          "dp": 2.3193,
+          "ic95_boot_inf": -0.091,
+          "ic95_boot_sup": 1.8205
+        }
+      },
+      "diferenca_el_nino_vs_la_nina": -0.0957,
+      "diferenca_el_nino_vs_neutro": 0.6332,
+      "variacao_pct_el_nino_vs_neutro": 1575.12,
+      "kruskal_wallis_H": 3.8787,
+      "kruskal_wallis_p": 0.1438,
+      "mann_whitney_en_vs_ln_p": 0.8308,
+      "mann_whitney_en_vs_nt_p": 0.09529,
+      "hac_ols_el_nino_vs_neutro": {
+        "coef": 0.5504,
+        "se_hac": 0.3281,
+        "p_value": 0.09343
+      },
+      "hac_ols_la_nina_vs_neutro": {
+        "coef": 0.5153,
+        "se_hac": 0.4974,
+        "p_value": 0.30016
+      }
+    }
+  ],
+  "defasagens": [
+    {
+      "relacao": "ONI(t-k) → Anomalia térmica Fortaleza(t)",
+      "x": "oni",
+      "y": "anomalia_temperatura",
+      "lag_meses": 0,
+      "n": 142,
+      "pearson_r": 0.1825,
+      "pearson_p": 0.0297,
+      "spearman_rho": 0.1262,
+      "spearman_p": 0.13449
+    },
+    {
+      "relacao": "ONI(t-k) → Anomalia térmica Fortaleza(t)",
+      "x": "oni",
+      "y": "anomalia_temperatura",
+      "lag_meses": 1,
+      "n": 142,
+      "pearson_r": 0.2785,
+      "pearson_p": 0.00079,
+      "spearman_rho": 0.1917,
+      "spearman_p": 0.02228
+    },
+    {
+      "relacao": "ONI(t-k) → Anomalia térmica Fortaleza(t)",
+      "x": "oni",
+      "y": "anomalia_temperatura",
+      "lag_meses": 2,
+      "n": 141,
+      "pearson_r": 0.3242,
+      "pearson_p": 9e-05,
+      "spearman_rho": 0.224,
+      "spearman_p": 0.00757
+    },
+    {
+      "relacao": "ONI(t-k) → Anomalia térmica Fortaleza(t)",
+      "x": "oni",
+      "y": "anomalia_temperatura",
+      "lag_meses": 3,
+      "n": 140,
+      "pearson_r": 0.3457,
+      "pearson_p": 3e-05,
+      "spearman_rho": 0.2419,
+      "spearman_p": 0.00399
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → Busca dessazonalizada CE(t)",
+      "x": "anomalia_temperatura",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 0,
+      "n": 143,
+      "pearson_r": 0.4701,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.3881,
+      "spearman_p": 0.0
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → Busca dessazonalizada CE(t)",
+      "x": "anomalia_temperatura",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 1,
+      "n": 142,
+      "pearson_r": 0.0976,
+      "pearson_p": 0.24774,
+      "spearman_rho": 0.0398,
+      "spearman_p": 0.6385
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → Busca dessazonalizada CE(t)",
+      "x": "anomalia_temperatura",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 2,
+      "n": 141,
+      "pearson_r": 0.0658,
+      "pearson_p": 0.43837,
+      "spearman_rho": 0.0688,
+      "spearman_p": 0.41789
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → Busca dessazonalizada CE(t)",
+      "x": "anomalia_temperatura",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 3,
+      "n": 140,
+      "pearson_r": 0.0742,
+      "pearson_p": 0.3838,
+      "spearman_rho": 0.051,
+      "spearman_p": 0.54985
+    },
+    {
+      "relacao": "Temp. média(t-k) → Interesse busca CE nível(t)",
+      "x": "temp_media",
+      "y": "interesse_ar",
+      "lag_meses": 0,
+      "n": 143,
+      "pearson_r": 0.5261,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.4103,
+      "spearman_p": 0.0
+    },
+    {
+      "relacao": "Temp. média(t-k) → Interesse busca CE nível(t)",
+      "x": "temp_media",
+      "y": "interesse_ar",
+      "lag_meses": 1,
+      "n": 142,
+      "pearson_r": 0.431,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.3368,
+      "spearman_p": 4e-05
+    },
+    {
+      "relacao": "Temp. média(t-k) → Interesse busca CE nível(t)",
+      "x": "temp_media",
+      "y": "interesse_ar",
+      "lag_meses": 2,
+      "n": 141,
+      "pearson_r": 0.322,
+      "pearson_p": 0.0001,
+      "spearman_rho": 0.262,
+      "spearman_p": 0.0017
+    },
+    {
+      "relacao": "Temp. média(t-k) → Interesse busca CE nível(t)",
+      "x": "temp_media",
+      "y": "interesse_ar",
+      "lag_meses": 3,
+      "n": 140,
+      "pearson_r": 0.1744,
+      "pearson_p": 0.03928,
+      "spearman_rho": 0.1367,
+      "spearman_p": 0.1072
+    },
+    {
+      "relacao": "ONI(t-k) → Busca dessazonalizada CE(t)",
+      "x": "oni",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 0,
+      "n": 142,
+      "pearson_r": 0.4038,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.4425,
+      "spearman_p": 0.0
+    },
+    {
+      "relacao": "ONI(t-k) → Busca dessazonalizada CE(t)",
+      "x": "oni",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 1,
+      "n": 142,
+      "pearson_r": 0.4891,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.505,
+      "spearman_p": 0.0
+    },
+    {
+      "relacao": "ONI(t-k) → Busca dessazonalizada CE(t)",
+      "x": "oni",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 2,
+      "n": 141,
+      "pearson_r": 0.5108,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.529,
+      "spearman_p": 0.0
+    },
+    {
+      "relacao": "ONI(t-k) → Busca dessazonalizada CE(t)",
+      "x": "oni",
+      "y": "interesse_ar_residuo_pct",
+      "lag_meses": 3,
+      "n": 140,
+      "pearson_r": 0.4922,
+      "pearson_p": 0.0,
+      "spearman_rho": 0.5187,
+      "spearman_p": 0.0
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → PMC Eletrodomésticos CE YoY(t)",
+      "x": "anomalia_temperatura",
+      "y": "pmc_volume_eletro_ce_yoy_pct",
+      "lag_meses": 0,
+      "n": 142,
+      "pearson_r": -0.1686,
+      "pearson_p": 0.04494,
+      "spearman_rho": -0.2504,
+      "spearman_p": 0.00266
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → PMC Eletrodomésticos CE YoY(t)",
+      "x": "anomalia_temperatura",
+      "y": "pmc_volume_eletro_ce_yoy_pct",
+      "lag_meses": 1,
+      "n": 141,
+      "pearson_r": -0.1514,
+      "pearson_p": 0.07307,
+      "spearman_rho": -0.1829,
+      "spearman_p": 0.02992
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → PMC Eletrodomésticos CE YoY(t)",
+      "x": "anomalia_temperatura",
+      "y": "pmc_volume_eletro_ce_yoy_pct",
+      "lag_meses": 2,
+      "n": 140,
+      "pearson_r": -0.1544,
+      "pearson_p": 0.06859,
+      "spearman_rho": -0.2694,
+      "spearman_p": 0.00129
+    },
+    {
+      "relacao": "Anomalia térmica(t-k) → PMC Eletrodomésticos CE YoY(t)",
+      "x": "anomalia_temperatura",
+      "y": "pmc_volume_eletro_ce_yoy_pct",
+      "lag_meses": 3,
+      "n": 139,
+      "pearson_r": -0.0534,
+      "pearson_p": 0.53229,
+      "spearman_rho": -0.1883,
+      "spearman_p": 0.02644
+    },
+    {
+      "relacao": "Busca dessaz.(t-k) → IPCA Ar-condicionado RMF MoM(t)",
+      "x": "interesse_ar_residuo_pct",
+      "y": "ipca_ar_rmf_mom",
+      "lag_meses": 0,
+      "n": 83,
+      "pearson_r": 0.0504,
+      "pearson_p": 0.6512,
+      "spearman_rho": -0.0239,
+      "spearman_p": 0.83042
+    },
+    {
+      "relacao": "Busca dessaz.(t-k) → IPCA Ar-condicionado RMF MoM(t)",
+      "x": "interesse_ar_residuo_pct",
+      "y": "ipca_ar_rmf_mom",
+      "lag_meses": 1,
+      "n": 83,
+      "pearson_r": 0.0431,
+      "pearson_p": 0.69871,
+      "spearman_rho": 0.0517,
+      "spearman_p": 0.64246
+    },
+    {
+      "relacao": "Busca dessaz.(t-k) → IPCA Ar-condicionado RMF MoM(t)",
+      "x": "interesse_ar_residuo_pct",
+      "y": "ipca_ar_rmf_mom",
+      "lag_meses": 2,
+      "n": 83,
+      "pearson_r": -0.0342,
+      "pearson_p": 0.75879,
+      "spearman_rho": -0.0494,
+      "spearman_p": 0.6574
+    },
+    {
+      "relacao": "Busca dessaz.(t-k) → IPCA Ar-condicionado RMF MoM(t)",
+      "x": "interesse_ar_residuo_pct",
+      "y": "ipca_ar_rmf_mom",
+      "lag_meses": 3,
+      "n": 83,
+      "pearson_r": 0.0535,
+      "pearson_p": 0.63116,
+      "spearman_rho": 0.0151,
+      "spearman_p": 0.89206
+    },
+    {
+      "relacao": "Câmbio YoY(t-k) → IPCA Ar-condicionado RMF 12m(t)",
+      "x": "cambio_yoy_pct",
+      "y": "ipca_ar_rmf_acum12m",
+      "lag_meses": 0,
+      "n": 72,
+      "pearson_r": 0.3278,
+      "pearson_p": 0.00494,
+      "spearman_rho": 0.3302,
+      "spearman_p": 0.00462
+    },
+    {
+      "relacao": "Câmbio YoY(t-k) → IPCA Ar-condicionado RMF 12m(t)",
+      "x": "cambio_yoy_pct",
+      "y": "ipca_ar_rmf_acum12m",
+      "lag_meses": 1,
+      "n": 72,
+      "pearson_r": 0.3621,
+      "pearson_p": 0.00177,
+      "spearman_rho": 0.3273,
+      "spearman_p": 0.00501
+    },
+    {
+      "relacao": "Câmbio YoY(t-k) → IPCA Ar-condicionado RMF 12m(t)",
+      "x": "cambio_yoy_pct",
+      "y": "ipca_ar_rmf_acum12m",
+      "lag_meses": 2,
+      "n": 72,
+      "pearson_r": 0.3804,
+      "pearson_p": 0.00098,
+      "spearman_rho": 0.3117,
+      "spearman_p": 0.00769
+    },
+    {
+      "relacao": "Câmbio YoY(t-k) → IPCA Ar-condicionado RMF 12m(t)",
+      "x": "cambio_yoy_pct",
+      "y": "ipca_ar_rmf_acum12m",
+      "lag_meses": 3,
+      "n": 72,
+      "pearson_r": 0.4104,
+      "pearson_p": 0.00034,
+      "spearman_rho": 0.3098,
+      "spearman_p": 0.00809
+    }
+  ]
+}

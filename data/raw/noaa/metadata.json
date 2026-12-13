@@ -1,0 +1,21 @@
+{
+  "source": "NOAA Climate Prediction Center (CPC)",
+  "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+  "documentation_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php",
+  "downloaded_at_utc": "2026-12-12T16:04:36.033873+00:00",
+  "total_records_all_years": 922,
+  "records_from_2015": 142,
+  "first_record_from_2015": {
+    "season": "DJF",
+    "year": 2015,
+    "total_sst": 27.28,
+    "anom": 0.73
+  },
+  "last_record": {
+    "season": "SON",
+    "year": 2026,
+    "total_sst": 29.44,
+    "anom": 2.73
+  },
+  "raw_file": "data\\raw\\noaa\\oni.ascii.txt"
+}

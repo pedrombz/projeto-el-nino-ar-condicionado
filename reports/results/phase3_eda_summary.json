@@ -1,0 +1,285 @@
+{
+  "generated_at_utc": "2026-12-12T17:15:37.481795+00:00",
+  "clima": {
+    "periodo": "2015-01 a 2026-11",
+    "temp_media_geral_c": 27.353,
+    "temp_max_media_geral_c": 31.74,
+    "temp_min_media_geral_c": 24.259,
+    "tendencia_anomalia_c_por_decada": 0.204,
+    "corr_temp_umidade_pearson": -0.5835,
+    "mes_mais_quente_medio": 12,
+    "mes_mais_frio_medio": 7,
+    "mes_mais_chuvoso_medio": 3,
+    "por_fase_enso": [
+      {
+        "fase_enso": "El Niño",
+        "n_meses": 50,
+        "temp_media": 27.456,
+        "temp_max": 31.628,
+        "anomalia_media": 0.103,
+        "anomalia_mediana": 0.084,
+        "anomalia_dp": 0.403,
+        "dias_calor_medio": 12.66,
+        "precipitacao_media": 144.829,
+        "umidade_media": 72.306
+      },
+      {
+        "fase_enso": "La Niña",
+        "n_meses": 30,
+        "temp_media": 27.42,
+        "temp_max": 31.753,
+        "anomalia_media": -0.097,
+        "anomalia_mediana": -0.132,
+        "anomalia_dp": 0.441,
+        "dias_calor_medio": 15.467,
+        "precipitacao_media": 129.934,
+        "umidade_media": 71.559
+      },
+      {
+        "fase_enso": "Neutro",
+        "n_meses": 62,
+        "temp_media": 27.207,
+        "temp_max": 31.79,
+        "anomalia_media": 0.02,
+        "anomalia_mediana": 0.006,
+        "anomalia_dp": 0.302,
+        "dias_calor_medio": 14.113,
+        "precipitacao_media": 118.656,
+        "umidade_media": 71.228
+      }
+    ],
+    "top_5_anomalias_termicas": [
+      {
+        "data": "2024-01",
+        "temp_media": 28.711,
+        "temp_max": 32.742,
+        "anomalia_temperatura": 1.179,
+        "dias_calor": 28.0,
+        "oni": 1.84,
+        "fase_enso": "El Niño",
+        "fonte_clima": "inmet_a305"
+      },
+      {
+        "data": "2016-03",
+        "temp_media": 28.026,
+        "temp_max": 31.184,
+        "anomalia_temperatura": 1.075,
+        "dias_calor": 2.0,
+        "oni": 1.69,
+        "fase_enso": "El Niño",
+        "fonte_clima": "reanalise_calibrada_era5_nasa"
+      },
+      {
+        "data": "2026-11",
+        "temp_media": 29.181,
+        "temp_max": 33.778,
+        "anomalia_temperatura": 1.023,
+        "dias_calor": 30.0,
+        "oni": NaN,
+        "fase_enso": NaN,
+        "fonte_clima": "reanalise_calibrada_era5_nasa"
+      },
+      {
+        "data": "2016-06",
+        "temp_media": 27.68,
+        "temp_max": 31.027,
+        "anomalia_temperatura": 0.814,
+        "dias_calor": 5.0,
+        "oni": 0.09,
+        "fase_enso": "Neutro",
+        "fonte_clima": "reanalise_calibrada_era5_nasa"
+      },
+      {
+        "data": "2016-05",
+        "temp_media": 27.872,
+        "temp_max": 31.362,
+        "anomalia_temperatura": 0.762,
+        "dias_calor": 6.0,
+        "oni": 0.57,
+        "fase_enso": "El Niño",
+        "fonte_clima": "reanalise_calibrada_era5_nasa"
+      }
+    ]
+  },
+  "demanda": {
+    "mes_maior_busca_ce": 11,
+    "mes_menor_busca_ce": 7,
+    "mes_maior_pmc_eletro_ce": 12,
+    "mes_menor_pmc_eletro_ce": 2,
+    "top_5_picos_busca_ce": [
+      {
+        "data": "2026-11",
+        "interesse_ar": 100,
+        "interesse_ar_br": 60,
+        "pmc_volume_eletro_ce_idx": NaN,
+        "temp_media": 29.18,
+        "anomalia_temperatura": 1.02,
+        "oni": NaN,
+        "fase_enso": NaN
+      },
+      {
+        "data": "2024-01",
+        "interesse_ar": 81,
+        "interesse_ar_br": 59,
+        "pmc_volume_eletro_ce_idx": 111.37,
+        "temp_media": 28.71,
+        "anomalia_temperatura": 1.18,
+        "oni": 1.84,
+        "fase_enso": "El Niño"
+      },
+      {
+        "data": "2023-11",
+        "interesse_ar": 73,
+        "interesse_ar_br": 100,
+        "pmc_volume_eletro_ce_idx": 134.09,
+        "temp_media": 28.39,
+        "anomalia_temperatura": 0.23,
+        "oni": 1.9,
+        "fase_enso": "El Niño"
+      },
+      {
+        "data": "2023-12",
+        "interesse_ar": 63,
+        "interesse_ar_br": 71,
+        "pmc_volume_eletro_ce_idx": 132.78,
+        "temp_media": 28.39,
+        "anomalia_temperatura": 0.17,
+        "oni": 1.99,
+        "fase_enso": "El Niño"
+      },
+      {
+        "data": "2025-11",
+        "interesse_ar": 58,
+        "interesse_ar_br": 39,
+        "pmc_volume_eletro_ce_idx": 141.14,
+        "temp_media": 28.17,
+        "anomalia_temperatura": 0.02,
+        "oni": -0.61,
+        "fase_enso": "Neutro"
+      }
+    ],
+    "por_fase_enso": [
+      {
+        "fase_enso": "El Niño",
+        "n_meses": 50,
+        "interesse_ar_medio": 35.04,
+        "interesse_ar_mediana": 31.5,
+        "interesse_ar_dp": 14.84,
+        "desvio_sazonal_gt_pct": 0.3,
+        "pmc_vol_eletro_ce_idx": 116.3,
+        "pmc_vol_eletro_ce_yoy": 3.65
+      },
+      {
+        "fase_enso": "La Niña",
+        "n_meses": 30,
+        "interesse_ar_medio": 32.93,
+        "interesse_ar_mediana": 31.5,
+        "interesse_ar_dp": 4.98,
+        "desvio_sazonal_gt_pct": -9.76,
+        "pmc_vol_eletro_ce_idx": 101.01,
+        "pmc_vol_eletro_ce_yoy": 8.39
+      },
+      {
+        "fase_enso": "Neutro",
+        "n_meses": 62,
+        "interesse_ar_medio": 34.05,
+        "interesse_ar_mediana": 28.5,
+        "interesse_ar_dp": 11.55,
+        "desvio_sazonal_gt_pct": 2.68,
+        "pmc_vol_eletro_ce_idx": 104.07,
+        "pmc_vol_eletro_ce_yoy": 0.9
+      }
+    ],
+    "participacao_relativa_busca_btu_2020_2026_pct": {
+      "comp_btu_9000_ce": 50.5,
+      "comp_btu_12000_ce": 40.4,
+      "comp_btu_18000_ce": 9.1
+    },
+    "participacao_relativa_busca_tecnologia_2020_2026_pct": {
+      "comp_tec_inverter_ce": 97.3,
+      "comp_tec_convencional_ce": 2.7
+    },
+    "zfm_split_anuais": {
+      "2022": 3925425,
+      "2023": 3798618,
+      "2024": 5911891,
+      "2025": 6280224,
+      "2026": 1957954
+    }
+  },
+  "precos": {
+    "acumulado_2020_01_a_2026_11": {
+      "ipca_geral_rmf_pct": 48.4,
+      "ipca_artigos_resid_rmf_pct": 31.78,
+      "ipca_eletro_rmf_pct": 23.43,
+      "ipca_ar_rmf_pct": 31.26,
+      "ipca_ventilador_rmf_pct": 17.48,
+      "ipca_geral_br_pct": 45.07,
+      "ipca_ar_br_pct": 31.73,
+      "preco_real_relativo_ar_rmf_pct": -11.55
+    },
+    "acumulado_2015_01_a_2026_11": {
+      "ipca_geral_rmf_pct": 96.47,
+      "ipca_eletro_rmf_pct": 40.19,
+      "ipca_ventilador_rmf_pct": 33.7,
+      "ipca_geral_br_pct": 88.17,
+      "ipca_ar_br_pct": 52.82,
+      "preco_real_relativo_ar_br_pct": -18.79
+    },
+    "por_fase_enso_rmf_2020_2026": [
+      {
+        "fase_enso": "El Niño",
+        "n_meses": 20,
+        "ipca_ar_rmf_mom_medio": -0.12,
+        "ipca_ar_rmf_mom_mediana": -0.025,
+        "ipca_geral_rmf_mom_medio": 0.316,
+        "spread_ar_vs_geral_rmf_pp": -0.436
+      },
+      {
+        "fase_enso": "La Niña",
+        "n_meses": 25,
+        "ipca_ar_rmf_mom_medio": 1.108,
+        "ipca_ar_rmf_mom_mediana": 0.89,
+        "ipca_geral_rmf_mom_medio": 0.717,
+        "spread_ar_vs_geral_rmf_pp": 0.391
+      },
+      {
+        "fase_enso": "Neutro",
+        "n_meses": 37,
+        "ipca_ar_rmf_mom_medio": -0.004,
+        "ipca_ar_rmf_mom_mediana": -0.27,
+        "ipca_geral_rmf_mom_medio": 0.418,
+        "spread_ar_vs_geral_rmf_pp": -0.422
+      }
+    ],
+    "por_fase_enso_br_2015_2026": [
+      {
+        "fase_enso": "El Niño",
+        "n_meses": 50,
+        "ipca_ar_br_mom_medio": 0.593,
+        "ipca_geral_br_mom_medio": 0.488,
+        "ipca_eletro_rmf_mom_medio": 0.206,
+        "spread_ar_vs_geral_br_pp": 0.105
+      },
+      {
+        "fase_enso": "La Niña",
+        "n_meses": 30,
+        "ipca_ar_br_mom_medio": 0.689,
+        "ipca_geral_br_mom_medio": 0.593,
+        "ipca_eletro_rmf_mom_medio": 0.928,
+        "spread_ar_vs_geral_br_pp": 0.096
+      },
+      {
+        "fase_enso": "Neutro",
+        "n_meses": 62,
+        "ipca_ar_br_mom_medio": -0.04,
+        "ipca_geral_br_mom_medio": 0.357,
+        "ipca_eletro_rmf_mom_medio": -0.053,
+        "spread_ar_vs_geral_br_pp": -0.397
+      }
+    ],
+    "mes_maior_alta_media_ar_rmf": 10,
+    "mes_maior_queda_media_ar_rmf": 5,
+    "corr_exploratoria_busca_vs_ipca12m_rmf": -0.4816
+  }
+}
