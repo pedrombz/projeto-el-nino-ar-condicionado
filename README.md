@@ -5,6 +5,7 @@
 ![Statsmodels](https://img.shields.io/badge/Modelagem-OLS--HAC%20%7C%20STL%20%7C%20SARIMAX-16A085?style=flat-square)
 ![Tests](https://img.shields.io/badge/Pytest-12%2F12%20passing-2E7D32?style=flat-square&logo=pytest&logoColor=white)
 ![Data](https://img.shields.io/badge/Dados%20Reais-Jan%2F2015%20%E2%80%93%20Nov%2F2026-D64541?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-0F766E?style=flat-square)
 
 > **Pesquisa quantitativa aplicada à Inteligência de Mercado** — analisando 12 anos de dados reais (`143` meses fechados, `jan/2015` a `nov/2026`) de **8+ fontes oficiais** para quantificar como o calor de Fortaleza e os ciclos do fenômeno **El Niño–Oscilação Sul (ENSO)** impactam a procura e os preços de aparelhos de ar-condicionado no Ceará.  
 > *Nenhum dado de 2027 foi fabricado: projeções futuras são apresentadas exclusivamente como cenários condicionais `SARIMAX`, separados da base observada.*
@@ -204,6 +205,14 @@ pytest -v
 # 6. Iniciar o Dashboard Executivo interativo
 streamlit run dashboard/app.py
 ```
+
+---
+
+## 9. Licença, Dados Públicos e Segurança
+
+- **Licença do código e documentação:** distribuídos sob a **[Licença MIT](LICENSE)** (`Copyright © 2026 Pedro Davi Monteiro`).
+- **Direitos dos dados:** as bases brutas e indicadores permanecem sob os termos públicos de suas respectivas instituições oficiais (`INMET`, `NOAA`, `ECMWF/Open-Meteo`, `NASA POWER`, `IBGE`, `IPEADATA`, `IPECE`, `Eletros/Suframa` e `Google Trends`), sempre citadas com rastreabilidade em [`docs/sources.md`](docs/sources.md).
+- **Segurança e privacidade:** o repositório não contém credenciais, tokens, caminhos locais pessoais nem dados pessoais identificáveis (LGPD). Consulte [`SECURITY.md`](SECURITY.md) para detalhes da política de segurança e coleta ética.
 
 ---
 
