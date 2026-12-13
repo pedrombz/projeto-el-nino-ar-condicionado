@@ -76,12 +76,12 @@ def add_enso_bands(fig: go.Figure, df: pd.DataFrame, row: int | None = None, col
             i += 1
 
 
-def style_plotly(fig: go.Figure, height: int = 420) -> go.Figure:
+def style_plotly(fig: go.Figure, height: int = 420, is_subplots: bool = False) -> go.Figure:
     fig.update_layout(
         template="plotly_white",
         height=height,
-        margin=dict(l=20, r=20, t=55, b=30),
-        legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0),
+        margin=dict(l=20, r=20, t=80 if is_subplots else 55, b=30),
+        legend=dict(orientation="h", yanchor="bottom", y=1.07 if is_subplots else 1.02, xanchor="left", x=0),
         hovermode="x unified",
     )
     return fig
@@ -177,39 +177,44 @@ if page == "Visão geral":
     ipca_ar_val = ipca_ar_12m_last.iloc[-1] if not ipca_ar_12m_last.empty else np.nan
     ipca_ar_period = df.loc[ipca_ar_12m_last.index[-1], "data"].strftime("%m/%Y") if not ipca_ar_12m_last.empty else "indisponível"
 
-    with st.container(horizontal=True):
+    k1, k2, k3, k4, k5 = st.columns(5)
+    with k1:
         st.metric(
-            "Temperatura média (Fortaleza)",
+            "Temp. média (Fortaleza)",
             f"{temp_med:.2f} °C",
-            f"{anom_med:+.2f} °C vs ref. 2015–24",
+            f"{anom_med:+.2f} °C vs ref.",
             border=True,
             help="Média mensal de Fortaleza (INMET A305 + ERA5 calibrado sazonalmente nas lacunas).",
         )
+    with k2:
         st.metric(
-            "Anomalia térmica máxima",
+            "Anomalia máxima",
             f"{df['anomalia_temperatura'].max():+.2f} °C",
             df.loc[df["anomalia_temperatura"].idxmax(), "data"].strftime("%b/%Y"),
             border=True,
             help="Maior desvio positivo mensal frente à referência climatológica 2015–2024.",
         )
+    with k3:
         st.metric(
-            "Interesse de busca (Ceará)",
+            "Busca AR (Ceará)",
             f"{busca_med:.1f} / 100",
             f"Pico: {int(df['interesse_ar'].max())} ({df.loc[df['interesse_ar'].idxmax(), 'data'].strftime('%b/%Y')})",
             border=True,
             help="Google Trends BR-CE para 'ar condicionado' (índice relativo de pesquisa, não representa vendas efetivas).",
         )
+    with k4:
         st.metric(
-            "PMC Eletrodomésticos CE (YoY)",
+            "PMC Eletro CE (YoY)",
             f"{pmc_yoy:+.1f}%" if pd.notna(pmc_yoy) else "N/D",
-            "Média anual no recorte",
+            "Média anual",
             border=True,
             help="IBGE PMC Tabela 8883 — Volume de vendas de Eletrodomésticos no Ceará (proxy estadual setorial).",
         )
+    with k5:
         st.metric(
-            "IPCA Ar-condicionado RMF (12m)",
+            "IPCA AR RMF (12m)",
             f"{ipca_ar_val:+.2f}%" if pd.notna(ipca_ar_val) else "Indisp. (<2020)",
-            f"Último mês: {ipca_ar_period}" if pd.notna(ipca_ar_val) else "Série inicia jan/2020",
+            f"Ref.: {ipca_ar_period}" if pd.notna(ipca_ar_val) else "Inicia jan/2020",
             border=True,
             help="IBGE IPCA Tabela 7060 — Subitem 3201002.Ar-condicionado na RM Fortaleza.",
         )
@@ -352,7 +357,7 @@ elif page == "Demanda":
         fig.add_trace(go.Scatter(x=df["data"], y=df["interesse_ar_br"], name="Busca Brasil (BR)", line=dict(color="#16A085", width=1.6, dash="dash")), row=1, col=1)
         fig.add_trace(go.Scatter(x=df["data"], y=df["pmc_volume_eletro_ce_idx"], name="PMC Volume Eletro CE", line=dict(color="#E67E22", width=2.0)), row=2, col=1)
         fig.add_trace(go.Scatter(x=df["data"], y=df["pmc_receita_eletro_ce_idx"], name="PMC Receita Nominal Eletro CE", line=dict(color="#7D3C98", width=1.6, dash="dot")), row=2, col=1)
-        style_plotly(fig, height=540)
+        style_plotly(fig, height=560, is_subplots=True)
         st.plotly_chart(
             fig,
             width="stretch",
@@ -445,7 +450,7 @@ elif page == "Preços":
             fig_p.add_trace(go.Scatter(x=df20["data"], y=df20["ipca_ventilador_rmf_idx2020"], name="IPCA Ventilador RMF", line=dict(color="#16A085", width=1.6, dash="dot")), row=1, col=1)
             fig_p.add_trace(go.Scatter(x=df20["data"], y=df20["ipca_ar_rmf_real_rel_geral_idx2020"], name="Preço real relativo AR / Geral", line=dict(color="#7D3C98", width=2.3)), row=2, col=1)
             fig_p.add_hline(y=100, line_dash="dash", line_color="#444444", row=2, col=1)
-            style_plotly(fig_p, height=540)
+            style_plotly(fig_p, height=560, is_subplots=True)
             st.plotly_chart(
                 fig_p,
                 width="stretch",
